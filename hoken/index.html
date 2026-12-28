@@ -9,190 +9,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5M4MMZRL4E"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5M4MMZRL4E');gtag('config','AW-18146496318');
 document.addEventListener('click',function(e){var a=e.target.closest('a[data-cta]');if(a){gtag('event','cta_click',{cta:a.dataset.cta,link_url:a.href});}});</script>
-<style>
-  :root{
-    --paper:#ffffff;
-    --paper-2:#eef6f1;
-    --ink:#1c2e25;
-    --ink-soft:#4b5a52;
-    --line:#d6e4db;
-    --accent:#1f7a4d;
-    --accent-soft:#dcefe3;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{font-size:16px}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",YuGothic,"Meiryo",sans-serif;
-    line-height:1.9;
-    letter-spacing:.02em;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:var(--accent)}
-  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
-  .serif{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif}
+<link rel="stylesheet" href="/assets/kit.css">
+</head><body>
+<p class="pr">広告｜本ページはアフィリエイト広告（PR）を含みます</p>
+<div class="top"><div class="w"><b><a href="/" style="color:inherit;text-decoration:none">いえうりノート</a></b>建てながら売る会社員の記録</div></div><main>
 
-  .pr{background:var(--ink);color:#e9e4da;font-size:.78rem;text-align:center;padding:6px 12px;letter-spacing:.04em}
-  header.site{border-bottom:1px solid var(--line)}
-  header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
-  .logo{font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--ink)}
-  .logo span{color:var(--accent)}
-  header nav a{font-size:.85rem;color:var(--ink-soft);text-decoration:none;margin-left:16px}
-
-  .hero{padding:56px 0 40px}
-  .hero .kicker{font-size:.85rem;color:var(--accent);font-weight:700;margin-bottom:14px}
-  .hero h1{font-size:clamp(1.7rem,5.2vw,2.5rem);line-height:1.45;font-weight:700;margin-bottom:22px}
-  .hero p{color:var(--ink-soft);max-width:36em}
-  .author{display:flex;gap:14px;align-items:flex-start;margin-top:28px;padding-top:22px;border-top:1px dashed var(--line);font-size:.9rem}
-  .author .mark{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:700}
-  .author b{display:block}
-
-  section{padding:44px 0;border-top:1px solid var(--line)}
-  h2{font-size:1.4rem;line-height:1.5;margin-bottom:18px}
-  h2 small{display:block;font-size:.78rem;color:var(--accent);letter-spacing:.12em;font-weight:700;margin-bottom:4px}
-  h3{font-size:1.08rem;margin:26px 0 8px}
-  p+p{margin-top:1em}
-  .muted{color:var(--ink-soft);font-size:.92rem}
-
-  /* Signature: 売却の進み具合ノート */
-  .ledger{margin-top:24px;border-left:2px solid var(--ink);padding-left:0;list-style:none}
-  .ledger li{position:relative;padding:4px 0 22px 30px}
-  .ledger li::before{content:"";position:absolute;left:-7px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
-  .ledger li.done::before{background:var(--ink)}
-  .ledger li.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
-  .ledger .step{font-weight:700}
-  .ledger .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;margin-left:8px;border-radius:3px;vertical-align:2px}
-  .ledger .done .tag{background:var(--paper-2);color:var(--ink-soft)}
-  .ledger .now .tag{background:var(--accent);color:#fff}
-  .ledger p{font-size:.92rem;color:var(--ink-soft);margin-top:2px}
-
-  table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:14px}
-  th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
-  th{background:var(--paper-2);font-weight:700;white-space:nowrap}
-
-  .svc{padding:22px 0;border-bottom:1px dashed var(--line)}
-  .svc:last-of-type{border-bottom:none}
-  .svc .for{font-size:.82rem;font-weight:700;color:var(--accent)}
-  .svc h3{margin-top:4px}
-  .svc dl{display:grid;grid-template-columns:7em 1fr;gap:4px 12px;font-size:.9rem;margin-top:8px}
-  .svc dt{color:var(--ink-soft)}
-  .svc .btn{display:inline-block;margin-top:14px;padding:10px 20px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:.9rem}
-  .svc .btn:hover{background:var(--ink);color:var(--paper)}
-
-  .check{list-style:none;margin-top:10px}
-  .check li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
-  .check li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:14px;border:1.5px solid var(--ink)}
-
-  details{border-bottom:1px solid var(--line);padding:14px 0}
-  summary{cursor:pointer;font-weight:700;list-style:none}
-  summary::before{content:"Q. ";color:var(--accent)}
-  details p{margin-top:8px;font-size:.93rem;color:var(--ink-soft)}
-
-  footer{background:var(--ink);color:#d9d3c7;padding:40px 0 30px;font-size:.85rem;margin-top:20px}
-  footer h2{color:#fff;font-size:1rem;margin-bottom:8px}
-  footer section{border-top:1px solid #33493d;padding:22px 0}
-  footer section:first-child{border-top:none;padding-top:0}
-  footer a{color:#9fdcb8}
-  footer .copy{margin-top:20px;color:#8fa597;font-size:.78rem}
-
-  @media (max-width:520px){
-    header nav{display:none}
-    .svc dl{grid-template-columns:1fr}
-    .svc dt{margin-top:6px}
-    th{white-space:normal}
-  }
-
-  .mk{background:linear-gradient(transparent 60%,var(--accent-soft) 60%);font-weight:700}
-  .data{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
-  .data div{border:1.5px solid var(--ink);padding:14px 16px}
-  .data b{display:block;font-size:1.6rem;line-height:1.3;color:var(--accent)}
-  .data span{font-size:.85rem;color:var(--ink-soft)}
-  .note{background:var(--paper-2);padding:16px 18px;margin-top:18px;font-size:.92rem}
-  .svc .btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
-  .svc .btn.main:hover{background:var(--ink);border-color:var(--ink)}
-  .src{font-size:.8rem;color:var(--ink-soft);margin-top:10px}
-</style>
-</head>
-<body>
-
-<div class="pr">本ページはアフィリエイト広告（PR）を含みます。掲載サービスの紹介により運営者が報酬を受け取る場合があります。</div>
-
-<header class="site">
-  <div class="wrap">
-    <a class="logo" href="/">いえうり<span>ノート</span></a>
-    <nav><a href="#point">見直すポイント</a><a href="#service">相談窓口</a></nav>
-  </div>
-</header>
-
-<main class="wrap">
-
-  <div class="hero">
-    <p class="kicker">家を買った・建てた人へ</p>
-    <h1 class="serif">家を買ったら、<br>生命保険は「減らせる」か確認する。</h1>
-    <p>住宅ローンを組むと、多くの場合<span class="mk">団体信用生命保険（団信）に加入します。</span>契約者に万一のことがあればローン残高が保険で支払われるため、それまで「家族の住まい」のために入っていた死亡保障が重なっている可能性があります。家計の固定費を見直すなら、ローン契約の直後がいちばん効果の出るタイミングです。</p>
-    <div class="author">
-      <div class="mark">筆</div>
-      <div><b>運営者：会社員（住み替え中）</b>新居の建築にあわせて家計を見直しました。保険の専門家ではないため、判断は必ずFPなどの専門家に相談してください。</div>
-    </div>
-  </div>
-
-  <section id="point">
-    <h2><small>POINT</small>家を買った人が見直したい3つの保険</h2>
-    <table>
-      <tr><th>保険</th><th>見直すポイント</th></tr>
-      <tr><td>生命保険（死亡保障）</td><td>団信で住居費がカバーされる分、必要な保障額が下がることがある</td></tr>
-      <tr><td>火災保険・地震保険</td><td>建物の構造・地域で保険料が大きく変わる。補償範囲を確認</td></tr>
-      <tr><td>医療保険・収入保障</td><td>ローン返済が続く期間に、働けなくなった場合の備えがあるか</td></tr>
-    </table>
-    <p class="note">金利が上がって返済額が増えると、毎月の固定費の余裕は小さくなります。<b>返済額が増える前に保険料を見直しておくと、家計に余裕を残しやすくなります。</b></p>
-  </section>
-
-  <section id="service">
-    <h2><small>SERVICE</small>相談の仕方で選ぶ2つの窓口</h2>
-    <div class="svc">
-      <p class="for">対面でじっくり相談したい人に</p>
-      <h3>1. 保険見直し本舗</h3>
-      <p>全国の相談窓口で、ファイナンシャルプランナーに保険の悩みを無料で相談できます。複数の保険会社の商品を比べて提案してもらえるので、今の保険と並べて見直したい人に向いています。</p>
-      <dl><dt>相談料</dt><dd>無料</dd><dt>取扱保険会社</dt><dd>約45社</dd><dt>相談方法</dt><dd>店舗のほか、訪問・オンラインにも対応</dd></dl>
-      <a class="btn main" href="https://www.hokepon.com/" target="_blank" rel="nofollow sponsored noopener" data-cta="hoken_honpo">保険見直し本舗で無料相談を予約する ›</a>
-    </div>
-    <div class="svc">
-      <p class="for">まず自分で気軽に聞いてみたい人に</p>
-      <h3>2. ほけんのAI（無料オンラインFP相談）</h3>
-      <p>保険や家計の悩みに答える会話AIです。24時間いつでも質問でき、必要に応じてFPとの無料オンライン相談につなげられます。人に会う前に、論点を整理したいときに便利です。</p>
-      <dl><dt>相談料</dt><dd>無料</dd><dt>対応時間</dt><dd>AIは24時間365日</dd><dt>強み</dt><dd>聞きにくい小さな疑問から気軽に確認できる</dd></dl>
-      <a class="btn" href="https://www.behavior.co.jp/services/hokengpt" target="_blank" rel="nofollow sponsored noopener" data-cta="hoken_ai">ほけんのAIで無料相談する ›</a>
-    </div>
-  </section>
-
-  <section id="faq">
-    <h2><small>FAQ</small>よくある質問</h2>
-    <details><summary>相談すると、保険に入らないといけませんか？</summary><p>いいえ。相談は無料で、提案を聞いたうえで加入しない判断もできます。</p></details>
-    <details><summary>団信に入っていれば生命保険は不要ですか？</summary><p>団信がカバーするのは住宅ローンの残高です。教育費や生活費の備えは別に必要になることがあるため、家族構成にあわせて専門家と確認してください。</p></details>
-  </section>
-
-</main>
-
-<footer id="about">
-  <div class="wrap">
-    <section>
-      <h2>運営者情報</h2>
-      <p>サイト名：いえうりノート<br>
-      運営者：いえうりノート編集部（会社員・住み替え中）<br>
-      お問い合わせ：Instagram <a href="https://www.instagram.com/fudou_ieuritai/" target="_blank" rel="noopener">@fudou_ieuritai</a> のDMまで</p>
-      <p>本ページの内容は運営者が調べた公開情報と各社の公式情報にもとづいています。売却・借入・保険の判断は、必ず各社の担当者や専門家と相談のうえ、ご自身で行ってください。</p>
-    </section>
-    <section>
-      <h2>広告について</h2>
-      <p>本サイトはアフィリエイトプログラムを利用しており、掲載サービスへの申し込みにより運営者が報酬を受け取る場合があります。掲載の順番と内容は運営者の判断で決めており、広告主の指示によるものではありません。サービス内容・対応エリアは変わることがあるため、最新情報は各社の公式サイトでご確認ください。</p>
-    </section>
-    <section>
-      <h2>プライバシーポリシー</h2>
-      <p>本サイトでは、アクセス解析のためにCookieを使用する場合があります。取得する情報に個人を特定するものは含まれません。</p>
-    </section>
-    <p class="copy">© いえうりノート</p>
-  </div>
-</footer>
-</body>
-</html>
+<section class="fv"><div class="w hero"><div><h1>家を買ったら、生命保険は減らせるかもしれません</h1><p>住宅ローンを組むと、多くの人が団信（団体信用生命保険）に入ります。万一のとき、ローンの残りを保険が払ってくれる仕組みです。つまり、家族の住まいのために入っていた保険と、役割が重なっているかもしれません。</p></div><img src="/assets/soco/h_pig.png" alt="" width="188" height="166" class="t">
+<div style="grid-column:1/-1"><a class="btn" href="https://www.hokepon.com/" target="_blank" rel="nofollow sponsored noopener" data-cta="hoken_honpo">重なっている保険を無料で見てもらう<small>保険見直し本舗・約45社から比較</small></a></div></div></section>
+<section id="point"><div class="w"><h2>見直すのは、この3つ</h2><ul class="cond"><li><b>生命保険（死亡保障）</b>団信で住まいの分が守られるので、必要な金額が下がることがあります。保険料が一番動きやすいのはここです。</li><li><b>火災保険と地震保険</b>建物の構造と地域で、保険料がかなり変わります。</li><li><b>医療保険と収入保障</b>ローンを返している間に働けなくなったら。ここは厚くする人もいます。</li></ul><p style="margin:0"><span class="mk">減らせるところを減らして、足りないところに回す</span>。それだけで、毎月の支払いを増やさずに備えを整えられます。</p></div></section>
+<section class="dark"><div class="w"><img src="/assets/soco/h_calc.png" alt="" width="143" height="177" class="pic" loading="lazy"><h2>月5,000円の重なりが、35年で210万円</h2><p>たとえば、重なっていた保険料が月5,000円だったとします。年に6万円、35年のローンが終わるまでに210万円です。</p><p style="margin:0">金利が上がって返済が増える前に見直しておくと、家計にゆとりが残ります。ローンの契約が終わった今が、ちょうどいいタイミングです。</p></div></section>
+<section class="pale" id="service"><div class="w"><img src="/assets/soco/consult_w.png" alt="" width="491" height="401" class="pic" loading="lazy"><h2>今の保険証券を持って行くなら、保険見直し本舗</h2><p>約45社の保険を扱っていて、今の保険と並べて見せてもらえます。相談は無料。店舗のほか、自宅への訪問やオンラインでも話せます。</p><dl><div><dt>相談料</dt><dd>無料</dd></div><div><dt>扱う保険会社</dt><dd>約45社</dd></div><div><dt>相談の方法</dt><dd>店舗、訪問、オンライン</dd></div></dl>
+<h3 class="vh">保険見直し本舗で相談した人の声</h3><div class="vc"><p class="vr"><b>3.9</b><i style="--p:78%" aria-hidden="true">★★★★★</i><span>Googleマップの口コミ11件（ニュウマン新宿店）</span></p><ul class="vl"><li><b>自分で調べても分からなかったことが、すっきりした</b>説明が丁寧で納得できたそうです。</li><li><b>結婚しても出産しても放っておいた保険を、やっと見直せた</b>駅から近くて個室だったので、子ども連れでも話しやすかったとのこと。</li><li><b>保険にくわしくなくても、ちゃんと分かった</b></li></ul><p class="n">Googleマップの口コミを要約（2026年12月28日確認）</p></div><a class="btn" href="https://www.hokepon.com/" target="_blank" rel="nofollow sponsored noopener" data-cta="hoken_honpo">保険見直し本舗で無料相談を予約する</a></div></section>
+<section><div class="w"><img src="/assets/soco/phone_w.png" alt="" width="247" height="392" class="pic s" loading="lazy"><h2>人に会う前に聞いてみたいなら、ほけんのAI</h2><p>LINEで質問すると、AIが24時間いつでも答えてくれます。「団信に入ったら、生命保険はいくら減らせる？」のような聞き方で大丈夫。もっとくわしく知りたくなったら、そのままFPの無料オンライン相談に進めます。</p>
+<h3 class="vh">ほけんのAIを使った人の声</h3><div class="vc"><ul class="vl"><li><b>子どもが寝たあとに、ゆっくり聞けて助かった</b>1歳のお子さんがいて、窓口に行くのは大変だと感じていた方です。<small>子育て中の方のブログ（nachanblog.com）より</small></li><li><b>名前も年収も入れずに、5分くらいで終わった</b><small>現役FPの体験記事（yuto-life.net）より</small></li></ul><p class="n">各記事の内容を要約（2026年12月28日確認）</p></div><a class="btn o" href="https://www.behavior.co.jp/services/hokengpt" target="_blank" rel="nofollow sponsored noopener" data-cta="hoken_ai">ほけんのAIで無料相談する</a></div></section>
+<section class="pale"><div class="w"><h2>相談する前に、気になること</h2><details><summary>相談したら、保険に入らないといけませんか？</summary><p>入らなくて大丈夫です。「今のままでいいですね」と言われて帰る人もいます。</p></details><details><summary>団信に入っていれば、生命保険はいりませんか？</summary><p>団信が払ってくれるのは、ローンの残りだけです。教育費と毎月の生活費は別に考えるので、お子さんがいる家庭は減らす金額を一緒に計算してもらいましょう。</p></details><details><summary>何を持って行けばいい？</summary><p>今の保険証券と、団信の内容が分かる書類です。スマホで撮った写真でも話は進みます。</p></details></div></section>
+<section class="end"><div class="w"><h2>引っ越しの片づけが終わる前に、済ませませんか？</h2><p>書類が手元にそろっている今が、いちばん楽です。1回の相談で、重なっているかどうかが分かります。</p><a class="btn" href="https://www.hokepon.com/" target="_blank" rel="nofollow sponsored noopener" data-cta="hoken_honpo">保険見直し本舗で無料相談を予約する</a><a class="btn o" href="https://www.behavior.co.jp/services/hokengpt" target="_blank" rel="nofollow sponsored noopener" data-cta="hoken_ai">先にLINEで聞いてみる</a></div></section>
+<section id="about"><div class="w"><h2>書いている人</h2><p>いえうりノート編集部。都内に住む会社員です。ハウスメーカーで新居を建てながら、いまの家を仲介会社と一緒に売っています。売る側として調べたこと、やってみて分かったことを書いています。</p><p class="n">お問い合わせは、Instagram <a href="https://www.instagram.com/fudou_ieuritai/" target="_blank" rel="noopener">@fudou_ieuritai</a> のDMまで。</p>
+<h3>広告について</h3><p class="n">このサイトは広告（PR）を含み、掲載サービスへの申し込みで運営者が報酬を受け取る場合があります。載せる順番と内容は、運営者が決めています。</p><h3>プライバシーについて</h3><p class="n" style="margin:0">アクセス解析のためにCookieを使う場合があります。個人を特定する情報は含みません。お問い合わせでいただいた情報は、返信のためだけに使います。</p></div></section></main>
+<footer><div class="w"><nav><a href="/">家を売る流れ</a><a href="/mansion/">マンションの査定</a><a href="/loan/">ローンが苦しいとき</a><a href="/iezukuri/">家づくりの順番</a></nav><div class="n"><p>掲載情報は2026年10〜12月時点の公開情報と各社の公式サイトによります。イラスト：ソコスト</p><p>いえうりノート</p></div></div></footer>
+<div class="st" id="st"><a class="" href="https://www.hokepon.com/" target="_blank" rel="nofollow sponsored noopener" data-cta="hoken_honpo">重なっている保険を無料で見てもらう</a></div><script>(function(){var s=document.getElementById('st'),f=document.querySelector('.fv'),e=document.querySelector('.end');function u(){s.classList.toggle('on',f.getBoundingClientRect().bottom<0&&e.getBoundingClientRect().top>innerHeight)}addEventListener('scroll',u,{passive:true});u()})();</script></body></html>

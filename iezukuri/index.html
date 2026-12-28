@@ -9,189 +9,21 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5M4MMZRL4E"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5M4MMZRL4E');gtag('config','AW-18146496318');
 document.addEventListener('click',function(e){var a=e.target.closest('a[data-cta]');if(a){gtag('event','cta_click',{cta:a.dataset.cta,link_url:a.href});}});</script>
-<style>
-  :root{
-    --paper:#ffffff;
-    --paper-2:#eef6f1;
-    --ink:#1c2e25;
-    --ink-soft:#4b5a52;
-    --line:#d6e4db;
-    --accent:#1f7a4d;
-    --accent-soft:#dcefe3;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{font-size:16px}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",YuGothic,"Meiryo",sans-serif;
-    line-height:1.9;
-    letter-spacing:.02em;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:var(--accent)}
-  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
-  .serif{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif}
+<link rel="stylesheet" href="/assets/kit.css">
+</head><body>
+<p class="pr">広告｜本ページはアフィリエイト広告（PR）を含みます</p>
+<div class="top"><div class="w"><b><a href="/" style="color:inherit;text-decoration:none">いえうりノート</a></b>建てながら売る会社員の記録</div></div><main>
 
-  .pr{background:var(--ink);color:#e9e4da;font-size:.78rem;text-align:center;padding:6px 12px;letter-spacing:.04em}
-  header.site{border-bottom:1px solid var(--line)}
-  header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
-  .logo{font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--ink)}
-  .logo span{color:var(--accent)}
-  header nav a{font-size:.85rem;color:var(--ink-soft);text-decoration:none;margin-left:16px}
-
-  .hero{padding:56px 0 40px}
-  .hero .kicker{font-size:.85rem;color:var(--accent);font-weight:700;margin-bottom:14px}
-  .hero h1{font-size:clamp(1.7rem,5.2vw,2.5rem);line-height:1.45;font-weight:700;margin-bottom:22px}
-  .hero p{color:var(--ink-soft);max-width:36em}
-  .author{display:flex;gap:14px;align-items:flex-start;margin-top:28px;padding-top:22px;border-top:1px dashed var(--line);font-size:.9rem}
-  .author .mark{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:700}
-  .author b{display:block}
-
-  section{padding:44px 0;border-top:1px solid var(--line)}
-  h2{font-size:1.4rem;line-height:1.5;margin-bottom:18px}
-  h2 small{display:block;font-size:.78rem;color:var(--accent);letter-spacing:.12em;font-weight:700;margin-bottom:4px}
-  h3{font-size:1.08rem;margin:26px 0 8px}
-  p+p{margin-top:1em}
-  .muted{color:var(--ink-soft);font-size:.92rem}
-
-  /* Signature: 売却の進み具合ノート */
-  .ledger{margin-top:24px;border-left:2px solid var(--ink);padding-left:0;list-style:none}
-  .ledger li{position:relative;padding:4px 0 22px 30px}
-  .ledger li::before{content:"";position:absolute;left:-7px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
-  .ledger li.done::before{background:var(--ink)}
-  .ledger li.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
-  .ledger .step{font-weight:700}
-  .ledger .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;margin-left:8px;border-radius:3px;vertical-align:2px}
-  .ledger .done .tag{background:var(--paper-2);color:var(--ink-soft)}
-  .ledger .now .tag{background:var(--accent);color:#fff}
-  .ledger p{font-size:.92rem;color:var(--ink-soft);margin-top:2px}
-
-  table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:14px}
-  th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
-  th{background:var(--paper-2);font-weight:700;white-space:nowrap}
-
-  .svc{padding:22px 0;border-bottom:1px dashed var(--line)}
-  .svc:last-of-type{border-bottom:none}
-  .svc .for{font-size:.82rem;font-weight:700;color:var(--accent)}
-  .svc h3{margin-top:4px}
-  .svc dl{display:grid;grid-template-columns:7em 1fr;gap:4px 12px;font-size:.9rem;margin-top:8px}
-  .svc dt{color:var(--ink-soft)}
-  .svc .btn{display:inline-block;margin-top:14px;padding:10px 20px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:.9rem}
-  .svc .btn:hover{background:var(--ink);color:var(--paper)}
-
-  .check{list-style:none;margin-top:10px}
-  .check li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
-  .check li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:14px;border:1.5px solid var(--ink)}
-
-  details{border-bottom:1px solid var(--line);padding:14px 0}
-  summary{cursor:pointer;font-weight:700;list-style:none}
-  summary::before{content:"Q. ";color:var(--accent)}
-  details p{margin-top:8px;font-size:.93rem;color:var(--ink-soft)}
-
-  footer{background:var(--ink);color:#d9d3c7;padding:40px 0 30px;font-size:.85rem;margin-top:20px}
-  footer h2{color:#fff;font-size:1rem;margin-bottom:8px}
-  footer section{border-top:1px solid #33493d;padding:22px 0}
-  footer section:first-child{border-top:none;padding-top:0}
-  footer a{color:#9fdcb8}
-  footer .copy{margin-top:20px;color:#8fa597;font-size:.78rem}
-
-  @media (max-width:520px){
-    header nav{display:none}
-    .svc dl{grid-template-columns:1fr}
-    .svc dt{margin-top:6px}
-    th{white-space:normal}
-  }
-
-  .mk{background:linear-gradient(transparent 60%,var(--accent-soft) 60%);font-weight:700}
-  .data{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
-  .data div{border:1.5px solid var(--ink);padding:14px 16px}
-  .data b{display:block;font-size:1.6rem;line-height:1.3;color:var(--accent)}
-  .data span{font-size:.85rem;color:var(--ink-soft)}
-  .note{background:var(--paper-2);padding:16px 18px;margin-top:18px;font-size:.92rem}
-  .svc .btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
-  .svc .btn.main:hover{background:var(--ink);border-color:var(--ink)}
-  .src{font-size:.8rem;color:var(--ink-soft);margin-top:10px}
-</style>
-</head>
-<body>
-
-<div class="pr">本ページはアフィリエイト広告（PR）を含みます。掲載サービスの紹介により運営者が報酬を受け取る場合があります。</div>
-
-<header class="site">
-  <div class="wrap">
-    <a class="logo" href="/">いえうり<span>ノート</span></a>
-    <nav><a href="#step">始める順番</a><a href="#service">相談窓口</a></nav>
-  </div>
-</header>
-
-<main class="wrap">
-
-  <div class="hero">
-    <p class="kicker">これから家を建てる・買う人へ</p>
-    <h1 class="serif">家づくりは、展示場に行く前に<br>「予算と順番」を決める。</h1>
-    <p>わたしは今、ハウスメーカーで新居を建てながら自宅を売っています。そこで実感したのは、<span class="mk">最初に「いくらまで借りるか」と「売るのと建てるのをどの順で進めるか」を決めないと、あとで計画が崩れる</span>ということです。金利が上がり始めた今は、借りられる額より「無理なく返せる額」から逆算するのが大事です。</p>
-    <div class="author">
-      <div class="mark">筆</div>
-      <div><b>運営者：会社員（住み替え中）</b>ハウスメーカーで新居を建築中。並行して自宅の売却を進めています。</div>
-    </div>
-  </div>
-
-  <section id="step">
-    <h2><small>STEP</small>家づくりを始める順番</h2>
-    <ol class="ledger">
-      <li class="done"><span class="step">予算を決める</span><p>年収ではなく、毎月返せる額から借入額を逆算する</p></li>
-      <li class="done"><span class="step">住み替えの順番を決める</span><p>今の家がある人は「売ってから建てる」か「建ててから売る」か</p></li>
-      <li class="now"><span class="step">会社の候補を絞る</span><p>希望と予算を伝えて、合う会社を3社ほどに絞る</p></li>
-      <li><span class="step">展示場・見学会で比べる</span><p>候補を絞ってから行くと、営業トークに流されにくい</p></li>
-    </ol>
-  </section>
-
-  <section id="service">
-    <h2><small>SERVICE</small>会社選びを手伝ってくれる2つの窓口</h2>
-    <div class="svc">
-      <p class="for">何から始めればいいかわからない人に</p>
-      <h3>1. LIFULL HOME'S 住まいの窓口</h3>
-      <p>不動産・住宅情報サイトLIFULL HOME'Sが運営する無料相談窓口です。ハウジングアドバイザーが予算や希望条件を整理し、要望に合う会社を紹介してくれます。</p>
-      <dl><dt>相談料</dt><dd>無料</dd><dt>相談方法</dt><dd>店舗・ビデオ通話</dd><dt>強み</dt><dd>予算の整理から会社の紹介までまとめて相談できる</dd></dl>
-      <a class="btn main" href="https://counter.homes.co.jp/lp/market001/" target="_blank" rel="nofollow sponsored noopener" data-cta="ie_homes">住まいの窓口に無料で相談する ›</a>
-    </div>
-    <div class="svc">
-      <p class="for">展示場を効率よく回りたい人に</p>
-      <h3>2. ホムホム（展示場見学予約）</h3>
-      <p>複数のハウスメーカーの住宅展示場・分譲住宅の見学予約をまとめてできるサービスです。候補が絞れたあと、比べたい会社を一度に予約できます。</p>
-      <dl><dt>費用</dt><dd>無料</dd><dt>できること</dt><dd>住宅展示場・分譲住宅の見学予約</dd><dt>強み</dt><dd>複数社の見学をまとめて予約できる</dd></dl>
-      <a class="btn" href="https://hom-hom.com/home" target="_blank" rel="nofollow sponsored noopener" data-cta="ie_homhom">展示場の見学を予約する ›</a>
-    </div>
-  </section>
-
-  <section id="faq">
-    <h2><small>FAQ</small>よくある質問</h2>
-    <details><summary>今の家を売ってから建てるべきですか？</summary><p>資金に余裕があれば「建ててから売る」ほうが仮住まいが要りません。売却代金を頭金にする場合は「売ってから建てる」が安全です。売却の進め方は<a href="/">いえうりノート</a>にまとめています。</p></details>
-    <details><summary>相談したら契約しないといけませんか？</summary><p>いいえ。どちらも無料で使え、紹介された会社と契約するかは自分で決められます。</p></details>
-  </section>
-
-</main>
-
-<footer id="about">
-  <div class="wrap">
-    <section>
-      <h2>運営者情報</h2>
-      <p>サイト名：いえうりノート<br>
-      運営者：いえうりノート編集部（会社員・住み替え中）<br>
-      お問い合わせ：Instagram <a href="https://www.instagram.com/fudou_ieuritai/" target="_blank" rel="noopener">@fudou_ieuritai</a> のDMまで</p>
-      <p>本ページの内容は運営者が調べた公開情報と各社の公式情報にもとづいています。売却・借入・保険の判断は、必ず各社の担当者や専門家と相談のうえ、ご自身で行ってください。</p>
-    </section>
-    <section>
-      <h2>広告について</h2>
-      <p>本サイトはアフィリエイトプログラムを利用しており、掲載サービスへの申し込みにより運営者が報酬を受け取る場合があります。掲載の順番と内容は運営者の判断で決めており、広告主の指示によるものではありません。サービス内容・対応エリアは変わることがあるため、最新情報は各社の公式サイトでご確認ください。</p>
-    </section>
-    <section>
-      <h2>プライバシーポリシー</h2>
-      <p>本サイトでは、アクセス解析のためにCookieを使用する場合があります。取得する情報に個人を特定するものは含まれません。</p>
-    </section>
-    <p class="copy">© いえうりノート</p>
-  </div>
-</footer>
-</body>
-</html>
+<section class="fv"><div class="w hero"><div><h1>家づくりは、展示場に行く前の1時間で決まる</h1><p>いま、ハウスメーカーで新居を建てています。やってみて思うのは、最初に予算と順番を決めておくと、そのあとがずっと楽だということ。その1時間を無料で手伝ってくれる窓口を紹介します。</p></div><img src="/assets/soco/h_plan.png" alt="" width="520" height="385">
+<div style="grid-column:1/-1"><a class="btn" href="https://counter.homes.co.jp/lp/market001/" target="_blank" rel="nofollow sponsored noopener" data-cta="ie_homes">予算の相談から無料で始める<small>LIFULL HOME&#39;S 住まいの窓口・ビデオ通話もOK</small></a></div></div></section>
+<section id="step"><div class="w"><h2>家づくりを始める順番は、この4段階</h2><ol class="ask"><li>毎月いくらなら返せるかを決める<small>銀行が貸してくれる金額より、暮らしに無理のない金額から逆算します</small></li><li>今の家を、いつ売るか決める<small>建ててから売ると仮住まいがいりません。売ってから建てると、頭金に回せます</small></li><li>会社を3社に絞る<small>希望と予算を伝えると、窓口が合いそうな会社を選んでくれます</small></li><li>展示場で比べる<small>絞ってから行くと、見るところが決まっているので疲れません</small></li></ol></div></section>
+<section class="dark"><div class="w"><img src="/assets/soco/sigh_m.png" alt="" width="243" height="465" class="pic" loading="lazy"><h2>いきなり展示場に行くと、一番豪華な家が基準になる</h2><p>モデルハウスは、オプションをたくさん付けた大きな家です。先に見てしまうと、自分の予算の家が小さく感じてしまいます。</p><p style="margin:0">先に予算と希望を整理しておけば、「うちに必要なのはここだけ」と落ち着いて見られます。</p></div></section>
+<section class="pale" id="service"><div class="w"><img src="/assets/soco/h_talk.png" alt="" width="520" height="323" class="pic l pw" loading="lazy"><h2>何から始めるか迷ったら、住まいの窓口</h2><p class="role">運営は、不動産情報サイトのLIFULL HOME'S</p><p>予算の組み立てから会社選びまで、アドバイザーが一緒に考えてくれます。特定のハウスメーカーの人ではないので、いろいろな会社を並べて聞けるのがいいところです。</p><dl><div><dt>相談料</dt><dd>無料</dd></div><div><dt>相談の方法</dt><dd>店舗、ビデオ通話</dd></div><div><dt>頼めること</dt><dd>予算の整理、土地探し、合う会社の紹介</dd></div></dl>
+<h3 class="vh">住まいの窓口で相談した人の声</h3><div class="vc"><ul class="vl"><li><b>説明が丁寧で、進む方向が決まった</b>行ってよかった、とのこと。<small>Googleマップの口コミ（新宿の店舗）より</small></li><li><b>小さい子どもを連れて行っても、安心して話せた</b><small>Googleマップの口コミ（新宿の店舗）より</small></li><li><b>営業されている感じが、まったくなかった</b><small>Xの投稿より</small></li><li><b>希望に合うメーカーを教えてもらえて、選ぶ時間が短くなった</b>先に展示場を回って、見て歩くのは大変だと感じていた方です。<small>口コミ記事（the-room-tour.com）より</small></li></ul><p class="n">掲載元の口コミを要約（2026年12月28日確認）</p></div><a class="btn" href="https://counter.homes.co.jp/lp/market001/" target="_blank" rel="nofollow sponsored noopener" data-cta="ie_homes">住まいの窓口に無料で相談する</a></div></section>
+<section><div class="w"><img src="/assets/soco/calendar.png" alt="" width="279" height="251" class="pic s" loading="lazy"><h2>会社が絞れたら、ホムホムで見学をまとめて予約</h2><p>住宅展示場や分譲住宅の見学を、何社分もまとめて予約できるサービスです。会社ごとに電話をかけなくて済むので、週末の予定が一度に決まります。利用は無料です。</p><a class="btn o" href="https://hom-hom.com/home" target="_blank" rel="nofollow sponsored noopener" data-cta="ie_homhom">展示場の見学を予約する</a></div></section>
+<section class="pale"><div class="w"><h2>相談する前に、気になること</h2><details><summary>今の家を、先に売ったほうがいい？</summary><p>貯金に余裕があれば、建ててから売るほうが引っ越しは1回で済みます。売ったお金を頭金にするなら、先に売り始めましょう。くわしくは<a href="/">家を売る流れ</a>に書きました。</p></details><details><summary>相談したら、契約しないといけませんか？</summary><p>契約するかどうかは自由です。話だけ聞いて、家族で考えてから決められます。</p></details><details><summary>土地が決まっていなくても相談できる？</summary><p>できます。土地と建物の予算をどう分けるか、というところから話せます。</p></details></div></section>
+<section class="end"><div class="w"><h2>次の週末は、展示場の前に相談へ</h2><p>1回話しておくだけで、見学で聞きたいことがはっきりします。ビデオ通話なら、家から出なくても大丈夫です。</p><a class="btn" href="https://counter.homes.co.jp/lp/market001/" target="_blank" rel="nofollow sponsored noopener" data-cta="ie_homes">住まいの窓口に無料で相談する</a><a class="btn o" href="https://hom-hom.com/home" target="_blank" rel="nofollow sponsored noopener" data-cta="ie_homhom">展示場の見学を予約する</a></div></section>
+<section id="about"><div class="w"><h2>書いている人</h2><p>いえうりノート編集部。都内に住む会社員です。ハウスメーカーで新居を建てながら、いまの家を仲介会社と一緒に売っています。売る側として調べたこと、やってみて分かったことを書いています。</p><p class="n">お問い合わせは、Instagram <a href="https://www.instagram.com/fudou_ieuritai/" target="_blank" rel="noopener">@fudou_ieuritai</a> のDMまで。</p>
+<h3>広告について</h3><p class="n">このサイトは広告（PR）を含み、掲載サービスへの申し込みで運営者が報酬を受け取る場合があります。載せる順番と内容は、運営者が決めています。</p><h3>プライバシーについて</h3><p class="n" style="margin:0">アクセス解析のためにCookieを使う場合があります。個人を特定する情報は含みません。お問い合わせでいただいた情報は、返信のためだけに使います。</p></div></section></main>
+<footer><div class="w"><nav><a href="/">家を売る流れ</a><a href="/mansion/">マンションの査定</a><a href="/loan/">ローンが苦しいとき</a><a href="/hoken/">家を買ったあとの保険</a></nav><div class="n"><p>掲載情報は2026年10〜12月時点の公開情報と各社の公式サイトによります。イラスト：ソコスト</p><p>いえうりノート</p></div></div></footer>
+<div class="st" id="st"><a class="" href="https://counter.homes.co.jp/lp/market001/" target="_blank" rel="nofollow sponsored noopener" data-cta="ie_homes">予算の相談から無料で始める</a></div><script>(function(){var s=document.getElementById('st'),f=document.querySelector('.fv'),e=document.querySelector('.end');function u(){s.classList.toggle('on',f.getBoundingClientRect().bottom<0&&e.getBoundingClientRect().top>innerHeight)}addEventListener('scroll',u,{passive:true});u()})();</script></body></html>

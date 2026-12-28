@@ -5,257 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>いえうりノート｜家を建てながら今の家を売る会社員の売却記録</title>
 <meta name="description" content="住み替えで自宅を売却中の会社員が、査定から引き渡しまでの流れと、状況別の査定先の選び方をまとめた記録です。">
-<style>
-  :root{
-    --paper:#ffffff;
-    --paper-2:#eef6f1;
-    --ink:#1c2e25;
-    --ink-soft:#4b5a52;
-    --line:#d6e4db;
-    --accent:#1f7a4d;
-    --accent-soft:#dcefe3;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{font-size:16px}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",YuGothic,"Meiryo",sans-serif;
-    line-height:1.9;
-    letter-spacing:.02em;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:var(--accent)}
-  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
-  .serif{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif}
+<link rel="stylesheet" href="/assets/kit.css">
+<script src="/en/tracking.js" defer></script>
+</head><body>
+<p class="pr">広告｜本ページはアフィリエイト広告（PR）を含みます</p>
+<div class="top"><div class="w"><b><a href="/" style="color:inherit;text-decoration:none">いえうりノート</a></b>建てながら売る会社員の記録</div></div><main>
 
-  .pr{background:var(--ink);color:#e9e4da;font-size:.78rem;text-align:center;padding:6px 12px;letter-spacing:.04em}
-  header.site{border-bottom:1px solid var(--line)}
-  header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
-  .logo{font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--ink)}
-  .logo span{color:var(--accent)}
-  header nav a{font-size:.85rem;color:var(--ink-soft);text-decoration:none;margin-left:16px}
-
-  .hero{padding:56px 0 40px}
-  .hero .kicker{font-size:.85rem;color:var(--accent);font-weight:700;margin-bottom:14px}
-  .hero h1{font-size:clamp(1.7rem,5.2vw,2.5rem);line-height:1.45;font-weight:700;margin-bottom:22px}
-  .hero p{color:var(--ink-soft);max-width:36em}
-  .author{display:flex;gap:14px;align-items:flex-start;margin-top:28px;padding-top:22px;border-top:1px dashed var(--line);font-size:.9rem}
-  .author .mark{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:700}
-  .author b{display:block}
-
-  section{padding:44px 0;border-top:1px solid var(--line)}
-  h2{font-size:1.4rem;line-height:1.5;margin-bottom:18px}
-  h2 small{display:block;font-size:.78rem;color:var(--accent);letter-spacing:.12em;font-weight:700;margin-bottom:4px}
-  h3{font-size:1.08rem;margin:26px 0 8px}
-  p+p{margin-top:1em}
-  .muted{color:var(--ink-soft);font-size:.92rem}
-
-  /* Signature: 売却の進み具合ノート */
-  .ledger{margin-top:24px;border-left:2px solid var(--ink);padding-left:0;list-style:none}
-  .ledger li{position:relative;padding:4px 0 22px 30px}
-  .ledger li::before{content:"";position:absolute;left:-7px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
-  .ledger li.done::before{background:var(--ink)}
-  .ledger li.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
-  .ledger .step{font-weight:700}
-  .ledger .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;margin-left:8px;border-radius:3px;vertical-align:2px}
-  .ledger .done .tag{background:var(--paper-2);color:var(--ink-soft)}
-  .ledger .now .tag{background:var(--accent);color:#fff}
-  .ledger p{font-size:.92rem;color:var(--ink-soft);margin-top:2px}
-
-  table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:14px}
-  th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
-  th{background:var(--paper-2);font-weight:700;white-space:nowrap}
-
-  .svc{padding:22px 0;border-bottom:1px dashed var(--line)}
-  .svc:last-of-type{border-bottom:none}
-  .svc .for{font-size:.82rem;font-weight:700;color:var(--accent)}
-  .svc h3{margin-top:4px}
-  .svc dl{display:grid;grid-template-columns:7em 1fr;gap:4px 12px;font-size:.9rem;margin-top:8px}
-  .svc dt{color:var(--ink-soft)}
-  .svc .btn{display:inline-block;margin-top:14px;padding:10px 20px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:.9rem}
-  .svc .btn:hover{background:var(--ink);color:var(--paper)}
-
-  .check{list-style:none;margin-top:10px}
-  .check li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
-  .check li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:14px;border:1.5px solid var(--ink)}
-
-  details{border-bottom:1px solid var(--line);padding:14px 0}
-  summary{cursor:pointer;font-weight:700;list-style:none}
-  summary::before{content:"Q. ";color:var(--accent)}
-  details p{margin-top:8px;font-size:.93rem;color:var(--ink-soft)}
-
-  footer{background:var(--ink);color:#d9d3c7;padding:40px 0 30px;font-size:.85rem;margin-top:20px}
-  footer h2{color:#fff;font-size:1rem;margin-bottom:8px}
-  footer section{border-top:1px solid #33493d;padding:22px 0}
-  footer section:first-child{border-top:none;padding-top:0}
-  footer a{color:#9fdcb8}
-  footer .copy{margin-top:20px;color:#8fa597;font-size:.78rem}
-
-  @media (max-width:520px){
-    header nav{display:none}
-    .svc dl{grid-template-columns:1fr}
-    .svc dt{margin-top:6px}
-    th{white-space:normal}
-  }
-</style>
-</head>
-<body>
-
-<div class="pr">本サイトはアフィリエイト広告（PR）を含みます。掲載サービスの紹介により運営者が報酬を受け取る場合があります。</div>
-
-<header class="site">
-  <div class="wrap">
-    <a class="logo" href="#">いえうり<span>ノート</span></a>
-    <nav>
-      <a href="#flow">売却の流れ</a>
-      <a href="#choose">査定先の選び方</a>
-      <a href="#about">運営者</a>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap">
-
-  <div class="hero">
-    <p class="kicker">住み替え中の会社員の売却記録</p>
-    <h1 class="serif">家を建てながら、<br>今の家を売っています。</h1>
-    <p>このサイトで言いたいことは一つです。<strong>査定は、金額の高さではなく「その金額の根拠」で選ぶべきです。</strong>査定額は売れる価格の約束ではありません。高い数字に惹かれて契約し、あとから値下げを重ねるのが、売却でいちばん避けたい流れだと考えています。</p>
-    <p>新居づくりと今の家の売却を同時に進めている当事者として、その判断に至った理由を進めた順に書いています。</p>
-    <div class="author">
-      <div class="mark">筆</div>
-      <div>
-        <b>運営者：会社員（都内在住）</b>
-        ハウスメーカーで新居を建築中。並行して、仲介会社と自宅の売却を進めています。不動産の専門家ではなく、売る側の当事者として書いています。
-      </div>
-    </div>
-  </div>
-
-  <section id="flow">
-    <h2><small>FLOW</small>家を売るまでの流れと、わたしの今</h2>
-    <p>売却は6つの段階に分かれます。住み替えの場合は、この順番を新居の完成日から逆算して組むべきです。わたしがいまどこにいるかを印で示しています。</p>
-    <ol class="ledger">
-      <li class="done"><span class="step">1. 相場を調べる</span><span class="tag">済</span>
-        <p>見るべきは成約事例です。ポータルに並ぶ売り出し価格は「売りたい価格」で、実際に売れた価格ではありません。売り出し価格だけで相場をつかむと、最初の値付けが高くなりすぎます。</p></li>
-      <li class="done"><span class="step">2. 査定を依頼する</span><span class="tag">済</span>
-        <p>依頼先は3社前後に絞るのがおすすめです。多すぎると、各社からの連絡に対応するだけで手一杯になります。比べるのは金額ではなく、「どの成約事例を根拠にしたか」を説明できるかどうかです。</p></li>
-      <li class="done"><span class="step">3. 媒介契約を結ぶ</span><span class="tag">済</span>
-        <p>一般・専任・専属専任の3種類があります。住み替えなら、専任媒介から始めるのが進めやすいと考えます。定期的な報告が義務づけられているので、新居の工程と売却の進み具合を並べて見やすいからです。</p></li>
-      <li class="now"><span class="step">4. 販売活動</span><span class="tag">いまここ</span>
-        <p>ポータル掲載と内覧対応の段階です。住み替えでいちばん難しいのは、新居の完成と今の家の引き渡しの時期を合わせることです。だから販売開始の前に、引き渡し日の希望を担当者に伝えておくべきです。</p></li>
-      <li><span class="step">5. 売買契約</span>
-        <p>買主が決まったら条件をすり合わせて契約します。住み替えなら、引き渡し日を少し先に設定できるかが交渉の焦点になります。</p></li>
-      <li><span class="step">6. 決済・引き渡し</span>
-        <p>残代金を受け取り、鍵を渡して完了です。ローンが残っていれば、ここで売却代金から完済します。</p></li>
-    </ol>
-  </section>
-
-  <section id="satei">
-    <h2><small>BASICS</small>最初の一歩は簡易査定で十分</h2>
-    <p>査定には3種類ありますが、売るか迷っている段階なら簡易査定から始めれば足ります。費用の心配もいりません。宅建業法のガイドラインで、不動産会社は査定にかかった費用を請求できないとされているためです。</p>
-    <table>
-      <tr><th>種類</th><th>中身</th><th>向いている人</th></tr>
-      <tr><td>AI・匿名査定</td><td>物件情報を入れると自動で目安が出る。精度は低め</td><td>まず相場感だけ知りたい</td></tr>
-      <tr><td>簡易（机上）査定</td><td>物件情報と取引事例から担当者が算出。数日で届く</td><td>売るか迷っている段階</td></tr>
-      <tr><td>訪問査定</td><td>担当者が現地で日当たり・管理状態などを確認。精度が高い</td><td>売却を具体的に考えている</td></tr>
-    </table>
-    <p class="muted" style="margin-top:12px">AI査定の数字だけで売り出し価格を決めるのは避けたほうがいいと考えます。日当たりや管理状態は反映されないからです。簡易査定で候補を絞り、訪問査定は本命の会社だけに頼むのが、手間と精度のバランスがいい進め方です。</p>
-  </section>
-
-  <section id="choose">
-    <h2><small>CHOOSE</small>状況別・査定を頼む先の選び方</h2>
-    <p>依頼先は、会社の知名度より先に「物件に売りにくい事情があるか」で分けるべきです。普通に売れる家を最初から買取に出すと、仲介より安くなりやすいからです。逆に、相続した空き家や共有持分、人が亡くなった家のような物件は、一般の仲介では扱いにくく、専門の買取会社のほうが話が早くなります。この考え方で、状況別に候補を挙げます。リンク先はいずれも各社の公式サイトです。</p>
-
-    <div class="svc">
-      <p class="for">売りにくい事情がない、普通に売れそうな家</p>
-      <h3>まずは仲介会社の査定から</h3>
-      <dl>
-        <dt>進め方</dt><dd>地域の仲介会社や大手の仲介会社に、簡易査定を頼む</dd>
-        <dt>わたしの見方</dt><dd>買取の査定を取るのは、仲介の査定額を見てからで十分。大手を1社入れておくと、他社の査定額が妥当かを測る物差しになる</dd>
-      </dl>
-    </div>
-
-    <div class="svc">
-      <p class="for">相続した空き家・共有持分・再建築不可など、仲介で断られそうな家</p>
-      <h3>ワケガイ</h3>
-      <dl>
-        <dt>運営</dt><dd>株式会社ネクスウィル</dd>
-        <dt>特徴</dt><dd>共有持分、借地権、再建築不可、長く空いた家などの訳あり不動産の買取に特化。全国対応</dd>
-        <dt>注意点</dt><dd>買取は仲介より価格が下がりやすい</dd>
-        <dt>わたしの見方</dt><dd>親族と共有している家のように、権利関係がこじれている物件ほど相談する価値がある。普通に売れる家なら、仲介の査定を先に取るべき</dd>
-      </dl>
-      <a class="btn" href="https://wakegai.jp/" target="_blank" rel="noopener">公式サイトを見る</a>
-    </div>
-
-    <div class="svc">
-      <p class="for">空き家や古い戸建てで、まず匿名で相場を知りたい人</p>
-      <h3>ラクウル</h3>
-      <dl>
-        <dt>運営</dt><dd>株式会社ネクサスプロパティマネジメント（東京都港区）</dd>
-        <dt>特徴</dt><dd>訳あり物件の買取を専門に扱う。AI査定は入力3項目、最短30秒で、個人情報なしの匿名で使え、営業電話もない</dd>
-        <dt>わたしの見方</dt><dd>電話がかかってくるのが嫌で査定を先延ばしにしている人は、最初の一歩にちょうどいい。具体的な金額を詰めるのは、そのあとの訪問査定で</dd>
-      </dl>
-      <a class="btn" href="https://raku-uru.org/" target="_blank" rel="noopener">公式サイトを見る</a>
-    </div>
-
-    <div class="svc">
-      <p class="for">人が亡くなった家（いわゆる事故物件）を売りたい人</p>
-      <h3>成仏不動産</h3>
-      <dl>
-        <dt>運営</dt><dd>マークスライフ株式会社</dd>
-        <dt>特徴</dt><dd>事故物件の買取を専門に扱い、リノベーションして事故物件に抵抗のない人へ届ける。全国対応</dd>
-        <dt>わたしの見方</dt><dd>一般の仲介では敬遠されやすい物件なので、最初から専門の会社に相談するほうが話が早い。告知の範囲に迷ったら、それも含めて相談したい</dd>
-      </dl>
-      <a class="btn" href="https://jobutsu.jp/" target="_blank" rel="noopener">公式サイトを見る</a>
-    </div>
-  </section>
-
-  <section id="before">
-    <h2><small>CHECK</small>査定の前に、ローン残高だけは必ず確認する</h2>
-    <p>書類はあとからでも揃えられますが、住宅ローンの残高だけは査定の前に把握しておくべきです。売却額で完済できるかどうかで、住み替えの資金計画がまるごと変わるからです。そのうえで、次の書類があると査定の話が具体的になります。</p>
-    <ul class="check">
-      <li>登記簿謄本（登記事項証明書）か、権利証・登記識別情報</li>
-      <li>購入時の売買契約書と重要事項説明書</li>
-      <li>間取り図・図面</li>
-      <li>住宅ローンの残高が分かる書類</li>
-      <li>固定資産税の納税通知書</li>
-      <li>マンションなら管理規約と、管理費・修繕積立金の金額</li>
-    </ul>
-    <p class="muted" style="margin-top:12px">全部なくても査定は受けられます。ただ、揃えてから頼むと各社の説明を同じ条件で比べられるので、手間をかける価値はあります。</p>
-  </section>
-
-  <section id="faq">
-    <h2><small>FAQ</small>査定前によく出る疑問</h2>
-    <details><summary>査定を頼んだら、売らないといけませんか？</summary>
-      <p>いいえ。査定は価格の目安を知るためのもので、売る義務はありません。だから迷っている段階でも、相場を知るために早めに頼んでおくほうがいいと考えます。媒介契約を結ぶまでは、どの会社に頼むかも自由です。</p></details>
-    <details><summary>営業の電話が多くなりませんか？</summary>
-      <p>頼んだ会社の数だけ連絡は来ます。これも依頼先を3社前後に絞るべき理由の一つです。電話が負担なら、「連絡はメールで」と申し込みフォームの備考欄に書いておきましょう。</p></details>
-    <details><summary>住み替えのとき、売るのと買うのはどちらが先ですか？</summary>
-      <p>新居を建てる住み替えなら、売却を先に動かし始めるべきだと考えます。建築中は完成日がほぼ決まっているので、そこから逆算して引き渡し日を決めやすいからです。売却を後回しにすると、新居のローンと今の家のローンが重なる期間が長くなります。</p></details>
-  </section>
-
-</main>
-
-<footer id="about">
-  <div class="wrap">
-    <section>
-      <h2>運営者情報</h2>
-      <p>サイト名：いえうりノート<br>
-      運営者：いえうりノート編集部（会社員・住み替え中）<br>
-      お問い合わせ：Instagram <a href="https://www.instagram.com/fudou_ieuritai/" target="_blank" rel="noopener">@fudou_ieuritai</a> のDMまで</p>
-      <p>会社員。住み替えのため、新居の建築と自宅の売却を並行して進めています。本サイトの内容は運営者の経験と、各社の公式情報をもとにしています。不動産の売却判断は、必ず各社の担当者と相談のうえご自身で行ってください。</p>
-    </section>
-    <section>
-      <h2>広告について</h2>
-      <p>本サイトはアフィリエイトプログラムを利用しており、掲載サービスへの申し込みにより運営者が報酬を受け取る場合があります。掲載内容は広告主の指示によるものではなく、運営者が調べた情報にもとづいています。サービス内容・対応エリアは変わることがあるため、最新情報は各社の公式サイトでご確認ください。</p>
-    </section>
-    <section>
-      <h2>プライバシーポリシー</h2>
-      <p>本サイトでは、アクセス解析のためにCookieを使用する場合があります。取得する情報に個人を特定するものは含まれません。お問い合わせでいただいた個人情報は、返信の目的以外には使用しません。</p>
-    </section>
-    <p class="copy">© いえうりノート</p>
-  </div>
-</footer>
-
-</body>
-</html>
+<section class="fv"><div class="w hero"><div><h1>家を建てながら、今の家を売っています</h1><p>都内の会社員です。新居の工事と自宅の売却を、同時に進めています。査定の頼み方から引き渡しまで、やってみて分かったことを順番に書いていきます。</p></div><img src="/assets/soco/h_new.png" alt="" width="409" height="300">
+<div style="grid-column:1/-1"><p style="margin:16px 0 0;font-weight:700">先にひとつだけ。査定は、金額の高さより「その金額の根拠」で選んでください。</p></div></div></section>
+<section id="choose"><div class="w"><h2>どんな家を売りますか？</h2><p>家の事情によって、最初に頼む先が変わります。</p>
+<ol class="rk nk"><li><b>ふつうに売れそうな家</b><small>仲介会社の簡易査定から</small><p>地域の会社と大手を混ぜて、3社ほどに頼みます。大手を1社入れておくと、ほかの査定額と比べる物差しになります。</p></li>
+<li><b>相続した空き家、共有持分、再建築不可</b><small><a href="#wakegai">ワケガイ</a>へ</small><p>仲介で断られやすい家は、専門の買取会社に相談するほうが早く片づきます。</p></li>
+<li><b>古い家の相場を、匿名で知りたい</b><small><a href="#rakuuru">ラクウル</a>へ</small><p>3項目の入力で、AIがその場で目安を出してくれます。</p></li>
+<li><b>家族が亡くなった家</b><small><a href="#jobutsu">成仏不動産</a>へ</small><p>専門に扱う会社があります。家の中の荷物も、そのままで相談できます。</p></li></ol></div></section>
+<section class="pale" id="flow"><div class="w"><h2>売却は6段階。わたしは今、4番目です</h2><p>住み替えの人は、新居の完成日から逆算して組むと無理がありません。</p>
+<ol class="ask stp"><li><span>相場を調べる<em>済</em></span><small>見るのは、実際に売れた価格（成約事例）です。ポータルに並ぶのは売主の希望額なので、少し高めに出ています</small></li>
+<li><span>査定を頼む<em>済</em></span><small>3社くらいがちょうどいいです。「どの成約事例をもとにしたか」を聞くと、会社の差がはっきり出ます</small></li>
+<li><span>媒介契約を結ぶ<em>済</em></span><small>住み替えなら専任媒介が楽です。定期的に報告が来るので、新居の工程と並べて見られます</small></li>
+<li><span>販売活動<em class="now">いまここ</em></span><small>ポータルへの掲載と内覧の対応。引き渡し日の希望は、売り出す前に担当者へ伝えておくのがコツです</small></li>
+<li>売買契約<small>引き渡し日を少し先にできるかが、住み替えでは交渉のポイントになります</small></li>
+<li>決済・引き渡し<small>残りの代金を受け取って、鍵を渡します。ローンもここで完済します</small></li></ol></div></section>
+<section><div class="w"><img src="/assets/soco/h_loupe.png" alt="" width="160" height="161" class="pic s" loading="lazy"><h2>最初の査定は、簡易査定で十分</h2><p>査定は無料です。迷っている段階なら、現地に来てもらわずに済む簡易査定から始めましょう。</p></div><div class="w ct"><table class="c3"><thead><tr><th>種類</th><th>内容</th><th>向いている人</th></tr></thead><tbody><tr><th>AI・匿名</th><td>物件情報を入れると、その場で目安が出る</td><td>相場感だけ知りたい</td></tr><tr><th>簡易査定</th><td class="me">担当者が取引事例から計算。数日で届く</td><td class="me">売るか迷っている</td></tr><tr><th>訪問査定</th><td>日当たりや管理状態まで見て計算。一番正確</td><td>売ると決めている</td></tr></tbody></table></div><div class="w"><p style="margin:18px 0 0">簡易査定で会社を絞って、本命だけに訪問してもらう。この順番だと、手間がかかりません。</p></div></section>
+<section class="dark"><div class="w"><img src="/assets/soco/h_old.png" alt="" width="365" height="379" class="pic" loading="lazy"><h2>「売れない」と言われた家にも、買い手はいます</h2><p>仲介会社に断られた。解体しないと無理だと言われた。そこで止まっている人に知ってほしいのが、訳ありの家を専門に買い取る会社です。</p><p style="margin:0">仲介より価格は低めになりますが、解体も片づけもせずに、固定資産税の負担から離れられます。放っておくより、ずっと気が楽になると思います。</p></div></section>
+<section class="pale" id="wakegai"><div class="w"><h2>共有持分や空き家なら、ワケガイ</h2><p class="role">運営は株式会社ネクスウィル。全国対応</p><p>共有持分、借地権、再建築不可、長く空いた家を専門に買い取っています。親族と権利を分け合っていて話が進まない、という人ほど相談する価値があります。</p>
+<h3 class="vh">ワケガイに売った人の声</h3><div class="vc"><p class="vr"><b>4.7</b><i style="--p:94%" aria-hidden="true">★★★★★</i><span>Googleマップの口コミ269件（株式会社ネクスウィル）</span></p><ul class="vl"><li><b>傾斜地に建つ古い家を、引き取ってもらえた</b>相続したものの、解体費が高くて困っていたそうです。</li><li><b>他社に断られ続けた部屋を買い取ってくれた</b>親族がただで住んでいる、という事情のある物件でした。</li><li><b>遠方の実家が、外からの確認だけで済んだ</b>青森のご実家を売った方です。</li><li><b>問い合わせから、3営業日くらいで契約できた</b></li></ul><p class="n">Googleマップの口コミを要約（2026年12月28日確認）</p></div><a class="btn" href="https://wakegai.jp/" target="_blank" rel="noopener">ワケガイの公式サイトを見る</a></div></section>
+<section id="rakuuru"><div class="w"><img src="/assets/soco/h_pc.png" alt="" width="437" height="308" class="pic" loading="lazy"><h2>匿名で相場だけ知りたいなら、ラクウル</h2><p class="role">運営は株式会社ネクサスプロパティマネジメント（東京都港区）</p><p>入力は3項目、最短30秒。名前も電話番号も入れずに、AIが目安を出してくれます。営業の電話もかかってきません。</p><p>電話が嫌で査定を後回しにしている人は、ここから始めるのがいいと思います。金額に納得したら、訪問査定で詰めていけます。</p><a class="btn o" href="https://raku-uru.org/" target="_blank" rel="noopener">ラクウルの公式サイトを見る</a></div></section>
+<section class="pale" id="jobutsu"><div class="w"><h2>家族が亡くなった家なら、成仏不動産</h2><p class="role">運営はマークスライフ株式会社。全国対応</p><p>事故物件を専門に買い取り、リノベーションをして、気にしない人へ届けている会社です。どこまで伝えるべきか、という告知の相談もできます。</p>
+<h3 class="vh">成仏不動産に相談した人の声</h3><div class="vc"><p class="vr"><b>4.9</b><i style="--p:98%" aria-hidden="true">★★★★★</i><span>Googleマップの口コミ51件（マークスライフ東京本店ほか）</span></p><ul class="vl"><li><b>途方に暮れていたけれど、査定額の理由まで分かりやすかった</b>訳ありの物件を抱えていた方です。</li><li><b>解体も片づけもせずに、そのまま売れた</b>荷物を置いたままで大丈夫だったそうです。</li><li><b>どこにも相手にされなかった山林や田畑まで、相談に乗ってくれた</b></li></ul><p class="n">Googleマップの口コミを要約（2026年12月28日確認）</p></div><a class="btn o" href="https://jobutsu.jp/" target="_blank" rel="noopener">成仏不動産の公式サイトを見る</a></div></section>
+<section><div class="w"><img src="/assets/soco/h_memo.png" alt="" width="152" height="202" class="pic p" loading="lazy"><h2>査定の前に、ローンの残高だけ確認する</h2><p>売ったお金で完済できるかどうかで、住み替えの計画が変わります。残高は、銀行のアプリや返済予定表で見られます。</p><ul class="cond"><li><b>権利証か、登記識別情報</b>登記簿謄本でも大丈夫です。</li><li><b>買ったときの契約書と、重要事項説明書</b>間取り図も一緒に。</li><li><b>固定資産税の納税通知書</b>毎年春に届くものです。</li><li><b>マンションなら、管理規約</b>管理費と修繕積立金の金額も控えておきます。</li></ul><p style="margin:0">全部そろっていなくても、査定は頼めます。</p></div></section>
+<section class="pale"><div class="w"><h2>査定を頼む前に、気になること</h2><details><summary>査定を頼んだら、売らないといけませんか？</summary><p>売らなくて大丈夫です。相場を知るためだけに頼む人もたくさんいます。</p></details><details><summary>営業の電話が多くなりませんか？</summary><p>頼んだ会社の数だけ連絡が来ます。3社くらいに絞って、申し込みフォームの備考に「連絡はメールで」と書いておくと落ち着きます。</p></details><details><summary>住み替えは、売るのと建てるのとどちらが先？</summary><p>新居を建てるなら、売却を早めに動かすのがおすすめです。完成日がだいたい決まっているので、逆算して引き渡し日を決めやすくなります。</p></details></div></section>
+<section class="end"><div class="w"><h2>いくらで売れるか、まず聞いてみませんか？</h2><p>金額が分かると、新居の予算も引っ越しの時期も決めやすくなります。</p><a class="btn" href="https://raku-uru.org/" target="_blank" rel="noopener">匿名で相場を調べる（ラクウル）</a><a class="btn o" href="https://wakegai.jp/" target="_blank" rel="noopener">訳ありの家を相談する（ワケガイ）</a></div></section>
+<section id="about"><div class="w"><h2>書いている人</h2><p>いえうりノート編集部。都内に住む会社員です。ハウスメーカーで新居を建てながら、いまの家を仲介会社と一緒に売っています。売る側として調べたこと、やってみて分かったことを書いています。</p><p class="n">お問い合わせは、Instagram <a href="https://www.instagram.com/fudou_ieuritai/" target="_blank" rel="noopener">@fudou_ieuritai</a> のDMまで。</p>
+<h3>広告について</h3><p class="n">このサイトは広告（PR）を含み、掲載サービスへの申し込みで運営者が報酬を受け取る場合があります。載せる順番と内容は、運営者が決めています。</p><h3>プライバシーについて</h3><p class="n" style="margin:0">アクセス解析のためにCookieを使う場合があります。個人を特定する情報は含みません。お問い合わせでいただいた情報は、返信のためだけに使います。</p></div></section></main>
+<footer><div class="w"><nav><a href="/mansion/">マンションの査定</a><a href="/loan/">ローンが苦しいとき</a><a href="/hoken/">家を買ったあとの保険</a><a href="/iezukuri/">家づくりの順番</a></nav><div class="n"><p>掲載情報は2026年10〜12月時点の公開情報と各社の公式サイトによります。イラスト：ソコスト</p><p>いえうりノート</p></div></div></footer></body></html>

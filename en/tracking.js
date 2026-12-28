@@ -49,9 +49,10 @@
   }
 
   function onClick(e) {
-    var a = e.target.closest ? e.target.closest('a[href*="px.a8.net"],a[href*="h.accesstrade.net"]') : null;
+    var a = e.target.closest ? e.target.closest('a[href*="px.a8.net"],a[href*="h.accesstrade.net"],a[rel~="sponsored"]') : null;
     if (!a) return;
-    var key = advertiserOf(a.href);
+    // ASPを通さない広告主リンクは、ドメイン名で記録する（コンバージョンは送らない）
+    var key = advertiserOf(a.href) || (/a8\.net|accesstrade\.net/.test(a.href) ? null : a.hostname);
     if (!key) return;
     var place = a.getAttribute("data-cta") || (a.closest(".yk-rank__banner") ? "banner" : (a.closest(".closing") ? "closing" : "card"));
     if (window.clarity) { window.clarity("set", "affiliate_click", key); window.clarity("event", "click_" + key); }

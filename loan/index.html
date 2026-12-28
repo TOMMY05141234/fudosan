@@ -9,218 +9,23 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5M4MMZRL4E"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5M4MMZRL4E');gtag('config','AW-18146496318');
 document.addEventListener('click',function(e){var a=e.target.closest('a[data-cta]');if(a){gtag('event','cta_click',{cta:a.dataset.cta,link_url:a.href});}});</script>
-<style>
-  :root{
-    --paper:#ffffff;
-    --paper-2:#eef6f1;
-    --ink:#1c2e25;
-    --ink-soft:#4b5a52;
-    --line:#d6e4db;
-    --accent:#1f7a4d;
-    --accent-soft:#dcefe3;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{font-size:16px}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",YuGothic,"Meiryo",sans-serif;
-    line-height:1.9;
-    letter-spacing:.02em;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:var(--accent)}
-  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
-  .serif{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif}
+<link rel="stylesheet" href="/assets/kit.css">
+</head><body>
+<p class="pr">広告｜本ページはアフィリエイト広告（PR）を含みます</p>
+<div class="top"><div class="w"><b><a href="/" style="color:inherit;text-decoration:none">いえうりノート</a></b>建てながら売る会社員の記録</div></div><main>
 
-  .pr{background:var(--ink);color:#e9e4da;font-size:.78rem;text-align:center;padding:6px 12px;letter-spacing:.04em}
-  header.site{border-bottom:1px solid var(--line)}
-  header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
-  .logo{font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--ink)}
-  .logo span{color:var(--accent)}
-  header nav a{font-size:.85rem;color:var(--ink-soft);text-decoration:none;margin-left:16px}
-
-  .hero{padding:56px 0 40px}
-  .hero .kicker{font-size:.85rem;color:var(--accent);font-weight:700;margin-bottom:14px}
-  .hero h1{font-size:clamp(1.7rem,5.2vw,2.5rem);line-height:1.45;font-weight:700;margin-bottom:22px}
-  .hero p{color:var(--ink-soft);max-width:36em}
-  .author{display:flex;gap:14px;align-items:flex-start;margin-top:28px;padding-top:22px;border-top:1px dashed var(--line);font-size:.9rem}
-  .author .mark{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:700}
-  .author b{display:block}
-
-  section{padding:44px 0;border-top:1px solid var(--line)}
-  h2{font-size:1.4rem;line-height:1.5;margin-bottom:18px}
-  h2 small{display:block;font-size:.78rem;color:var(--accent);letter-spacing:.12em;font-weight:700;margin-bottom:4px}
-  h3{font-size:1.08rem;margin:26px 0 8px}
-  p+p{margin-top:1em}
-  .muted{color:var(--ink-soft);font-size:.92rem}
-
-  /* Signature: 売却の進み具合ノート */
-  .ledger{margin-top:24px;border-left:2px solid var(--ink);padding-left:0;list-style:none}
-  .ledger li{position:relative;padding:4px 0 22px 30px}
-  .ledger li::before{content:"";position:absolute;left:-7px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
-  .ledger li.done::before{background:var(--ink)}
-  .ledger li.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
-  .ledger .step{font-weight:700}
-  .ledger .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;margin-left:8px;border-radius:3px;vertical-align:2px}
-  .ledger .done .tag{background:var(--paper-2);color:var(--ink-soft)}
-  .ledger .now .tag{background:var(--accent);color:#fff}
-  .ledger p{font-size:.92rem;color:var(--ink-soft);margin-top:2px}
-
-  table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:14px}
-  th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
-  th{background:var(--paper-2);font-weight:700;white-space:nowrap}
-
-  .svc{padding:22px 0;border-bottom:1px dashed var(--line)}
-  .svc:last-of-type{border-bottom:none}
-  .svc .for{font-size:.82rem;font-weight:700;color:var(--accent)}
-  .svc h3{margin-top:4px}
-  .svc dl{display:grid;grid-template-columns:7em 1fr;gap:4px 12px;font-size:.9rem;margin-top:8px}
-  .svc dt{color:var(--ink-soft)}
-  .svc .btn{display:inline-block;margin-top:14px;padding:10px 20px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:.9rem}
-  .svc .btn:hover{background:var(--ink);color:var(--paper)}
-
-  .check{list-style:none;margin-top:10px}
-  .check li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
-  .check li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:14px;border:1.5px solid var(--ink)}
-
-  details{border-bottom:1px solid var(--line);padding:14px 0}
-  summary{cursor:pointer;font-weight:700;list-style:none}
-  summary::before{content:"Q. ";color:var(--accent)}
-  details p{margin-top:8px;font-size:.93rem;color:var(--ink-soft)}
-
-  footer{background:var(--ink);color:#d9d3c7;padding:40px 0 30px;font-size:.85rem;margin-top:20px}
-  footer h2{color:#fff;font-size:1rem;margin-bottom:8px}
-  footer section{border-top:1px solid #33493d;padding:22px 0}
-  footer section:first-child{border-top:none;padding-top:0}
-  footer a{color:#9fdcb8}
-  footer .copy{margin-top:20px;color:#8fa597;font-size:.78rem}
-
-  @media (max-width:520px){
-    header nav{display:none}
-    .svc dl{grid-template-columns:1fr}
-    .svc dt{margin-top:6px}
-    th{white-space:normal}
-  }
-
-  .mk{background:linear-gradient(transparent 60%,var(--accent-soft) 60%);font-weight:700}
-  .data{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
-  .data div{border:1.5px solid var(--ink);padding:14px 16px}
-  .data b{display:block;font-size:1.6rem;line-height:1.3;color:var(--accent)}
-  .data span{font-size:.85rem;color:var(--ink-soft)}
-  .note{background:var(--paper-2);padding:16px 18px;margin-top:18px;font-size:.92rem}
-  .svc .btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
-  .svc .btn.main:hover{background:var(--ink);border-color:var(--ink)}
-  .src{font-size:.8rem;color:var(--ink-soft);margin-top:10px}
-</style>
-</head>
-<body>
-
-<div class="pr">本ページはアフィリエイト広告（PR）を含みます。掲載サービスの紹介により運営者が報酬を受け取る場合があります。</div>
-
-<header class="site">
-  <div class="wrap">
-    <a class="logo" href="/">いえうり<span>ノート</span></a>
-    <nav><a href="#now">いまの状況</a><a href="#choose">選び方</a><a href="#service">相談先</a></nav>
-  </div>
-</header>
-
-<main class="wrap">
-
-  <div class="hero">
-    <p class="kicker">金利が上がり、返済が重くなってきた人へ</p>
-    <h1 class="serif">住宅ローンが苦しいときは、<br>滞納する前に「売り方」を決める。</h1>
-    <p>このページで伝えたいことは一つです。<span class="mk">返済が厳しいと感じたら、滞納が続く前に相談先を決めてください。</span>滞納が長引いて競売に進むと、売る時期も価格も自分で決められなくなります。任意売却やリースバックは、自分で選べる時間が残っているうちにしか使えない選択肢です。</p>
-    <div class="author">
-      <div class="mark">筆</div>
-      <div><b>運営者：会社員（住み替え中）</b>自宅の売却を進めるなかで、住宅ローンが残った家の売り方を調べました。不動産や法律の専門家ではないため、制度の説明は一般的な内容にとどめています。</div>
-    </div>
-  </div>
-
-  <section id="now">
-    <h2><small>NOW</small>いま、返済の負担が増えやすい理由</h2>
-    <p>住宅ローン利用者の多くは変動金利で借りています。日銀の利上げにあわせて変動金利の基準金利も上がっており、返済額の見直しが続いています。一方、首都圏の中古マンションは価格が下がり始めました。</p>
-    <div class="data">
-      <div><b>5か月連続</b><span>東京23区の中古マンション平均売り出し価格が前月比で下落（2026年10月、東京カンテイ調べ）</span></div>
-      <div><b>−14.2%</b><span>東京23区の中古タワーマンション流通価格の前年同月比（2026年10月、マーキュリー調べ）</span></div>
-    </div>
-    <p style="margin-top:18px">返済額が上がり、家の価格が下がる。この二つが同時に起きると、<span class="mk">売ってもローンが残る「オーバーローン」になりやすくなります。</span>だからこそ、価格が大きく下がる前、滞納が始まる前の判断が大事です。</p>
-  </section>
-
-  <section id="choose">
-    <h2><small>CHOOSE</small>状況別の選び方</h2>
-    <table>
-      <tr><th>いまの状況</th><th>考えたい方法</th></tr>
-      <tr><td>売ればローンを完済できる</td><td>通常の売却（仲介）。<a href="/">いえうりノート</a>の査定の進め方を参考にしてください</td></tr>
-      <tr><td>売ってもローンが残る・滞納が始まった</td><td>任意売却。金融機関の同意を得て、競売より前に市場で売る方法</td></tr>
-      <tr><td>家に住み続けたい・引っ越せない事情がある</td><td>リースバック。家を売ったあと、賃料を払って住み続ける方法</td></tr>
-    </table>
-    <p class="note">任意売却は、金融機関との調整が必要なため、専門の会社に相談するのが一般的です。リースバックは、売却価格が相場より低くなりやすく、毎月の賃料もかかります。<b>「住み続けられる」ことと「手元に残るお金」のどちらを優先するかを先に決めておくと、相談が早く進みます。</b></p>
-  </section>
-
-  <section id="service">
-    <h2><small>SERVICE</small>相談先は3社。目的で選び分けます</h2>
-    <div class="svc">
-      <p class="for">返済が厳しい・滞納が始まった人に</p>
-      <h3>1. リトライ（任意売却の相談）</h3>
-      <p>住宅ローンの返済に困っている人向けの相談窓口です。周りに知られずに相談でき、相談は何度でも無料。競売より高く売るための任意売却を進めてくれます。</p>
-      <dl><dt>向いている人</dt><dd>売ってもローンが残りそうな人、滞納が始まった人</dd><dt>相談料</dt><dd>無料（何度でも）</dd><dt>強み</dt><dd>競売になる前に、市場に近い価格で売る段取りを任せられる</dd></dl>
-      <a class="btn main" href="https://re-try.org/lp1/" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_retry">任意売却について無料で相談する ›</a>
-    </div>
-    <div class="svc">
-      <p class="for">家に住み続けたい人に</p>
-      <h3>2. つなぎ家（リースバック）</h3>
-      <p>自宅を売ったあとも賃貸として同じ家に住み続けられるリースバックの相談先です。任意売却・相続登記・債務整理も、提携の司法書士・弁護士とまとめて相談できます。</p>
-      <dl><dt>相談料</dt><dd>無料・秘密厳守</dd><dt>資金化の早さ</dt><dd>最短5日で資金を受け取れる</dd><dt>強み</dt><dd>ローン・相続・債務の問題を一つの窓口で相談できる</dd></dl>
-      <a class="btn" href="https://tunagi-ya.jp/" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_tsunagiya">つなぎ家に無料で相談する ›</a>
-    </div>
-    <div class="svc">
-      <p class="for">1都3県で、まず審査だけ受けたい人に</p>
-      <h3>3. 総合マネージメントサービス（リースバック無料審査）</h3>
-      <p>1都3県の物件を対象に、引っ越さずに資金をつくるリースバックの無料審査を受け付けています。介護や通学など、転居を避けたい事情がある人に向いています。</p>
-      <dl><dt>対象エリア</dt><dd>東京・神奈川・千葉・埼玉</dd><dt>費用</dt><dd>査定・相談は無料。成約までは費用なし</dd><dt>強み</dt><dd>事務所など移転しにくい物件にも対応</dd></dl>
-      <a class="btn" href="https://www.ams-tokyo.co.jp/afset/afleaseback.php" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_ams">リースバックの無料審査を申し込む ›</a>
-    </div>
-  </section>
-
-  <section id="check">
-    <h2><small>CHECK</small>相談する前に用意しておくもの</h2>
-    <ul class="check">
-      <li>住宅ローンの残高がわかる書類（返済予定表など）</li>
-      <li>毎月の返済額と、滞納があればその月数</li>
-      <li>物件の住所・広さ・築年数</li>
-      <li>住み続けたいか、手放してもよいか</li>
-    </ul>
-  </section>
-
-  <section id="faq">
-    <h2><small>FAQ</small>よくある質問</h2>
-    <details><summary>滞納していなくても相談できますか？</summary><p>できます。むしろ滞納が始まる前のほうが選べる方法が多く、売却の時期も自分で決めやすくなります。</p></details>
-    <details><summary>家族や近所に知られずに進められますか？</summary><p>任意売却やリースバックは、通常の売却と同じように進めるため、事情を周りに説明する必要は基本的にありません。進め方は相談先に確認してください。</p></details>
-    <details><summary>任意売却とリースバックは併用できますか？</summary><p>相談先によっては、任意売却で売った家をそのまま借りる形で両方を組み合わせられる場合があります。</p></details>
-  </section>
-
-</main>
-
-<footer id="about">
-  <div class="wrap">
-    <section>
-      <h2>運営者情報</h2>
-      <p>サイト名：いえうりノート<br>
-      運営者：いえうりノート編集部（会社員・住み替え中）<br>
-      お問い合わせ：Instagram <a href="https://www.instagram.com/fudou_ieuritai/" target="_blank" rel="noopener">@fudou_ieuritai</a> のDMまで</p>
-      <p>本ページの内容は運営者が調べた公開情報と各社の公式情報にもとづいています。売却・借入・保険の判断は、必ず各社の担当者や専門家と相談のうえ、ご自身で行ってください。</p>
-    </section>
-    <section>
-      <h2>広告について</h2>
-      <p>本サイトはアフィリエイトプログラムを利用しており、掲載サービスへの申し込みにより運営者が報酬を受け取る場合があります。掲載の順番と内容は運営者の判断で決めており、広告主の指示によるものではありません。サービス内容・対応エリアは変わることがあるため、最新情報は各社の公式サイトでご確認ください。</p>
-    </section>
-    <section>
-      <h2>プライバシーポリシー</h2>
-      <p>本サイトでは、アクセス解析のためにCookieを使用する場合があります。取得する情報に個人を特定するものは含まれません。</p>
-    </section>
-    <p class="copy">© いえうりノート</p>
-  </div>
-</footer>
-</body>
-</html>
+<section class="fv"><div class="w hero"><div><h1>住宅ローンが苦しくなったら、早く相談した人ほど選べる方法が多い</h1><p>来月の引き落としが不安。ボーナス払いがきつい。そう感じた今なら、売る時期も価格も自分で決められます。無料で相談できる3社を、目的別にまとめました。</p></div><img src="/assets/soco/sigh_m.png" alt="" width="243" height="465" class="t">
+<div style="grid-column:1/-1"><a class="btn" href="https://re-try.org/lp1/" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_retry">返済の悩みを無料で相談する<small>リトライ・何度でも無料・周りに知られずに</small></a></div></div></section>
+<section id="choose"><div class="w"><h2>あなたに合う方法は、この3つのどれか</h2></div><div class="w ct"><table class="c2"><thead><tr><th>今の状況</th><th>使える方法</th></tr></thead><tbody><tr><th>売れば完済できる</th><td><strong>ふつうの売却</strong><small>進め方は<a href="/">家を売る流れ</a>へ</small></td></tr><tr><th>売っても残る、滞納が始まった</th><td class="me"><strong>任意売却</strong><small>銀行の同意をもらって、競売になる前に市場で売る</small></td></tr><tr><th>この家に住み続けたい</th><td class="me"><strong>リースバック</strong><small>家を売って現金を受け取り、家賃を払って同じ家に住む</small></td></tr></tbody></table></div><div class="w"><p style="margin:18px 0 0">子どもの学校を変えたくない、親の介護がある。そういう人はリースバック。月々の負担をできるだけ軽くしたい人は、任意売却から相談してみてください。</p></div></section>
+<section class="dark" id="now"><div class="w"><img src="/assets/soco/h_calc.png" alt="" width="143" height="177" class="pic" loading="lazy"><h2>待つほど、選べる方法が減っていきます</h2><p>日銀の利上げで、変動金利の返済額は上がりはじめました。いっぽうで、家の値段は下がりはじめています。</p><ul class="foe"><li><b>5か月連続</b><span>東京23区の中古マンションの売り出し価格が、前の月より下がった（2026年10月、東京カンテイ）</span></li><li><b>−14.2%</b><span>東京23区の中古タワーマンションの価格、前年同月比（同、マーキュリー）</span></li></ul><p style="margin:0">滞納が続いて競売になると、時期も価格も選べません。1回も滞納していない今が、いちばん動きやすいときです。</p></div></section>
+<section class="pale" id="service"><div class="w"><img src="/assets/soco/consult_m.png" alt="" width="491" height="397" class="pic" loading="lazy"><h2>売ってもローンが残りそうなら、リトライ</h2><p class="role">任意売却の専門窓口。運営は株式会社ネクサスプロパティマネジメント</p><p>銀行との交渉から、売ったあとの住まい探しまで手伝ってくれます。相談は何度でも無料で、近所や職場に知られずに進められます。</p><dl><div><dt>相談料</dt><dd>無料<small>何度でも</small></dd></div><div><dt>地域</dt><dd>全国</dd></div><div><dt>頼めること</dt><dd>銀行との交渉、売却、次の住まい探し</dd></div></dl>
+<h3 class="vh">リトライに相談した人の声</h3><div class="vc"><ul class="vl"><li><b>競売なら2,000万円と言われた家が、2,500万円で売れた</b>競売の通知が届いて、もうだめだと思っていた方です。手元に再出発の資金も残せたそうです。</li><li><b>病気で働けなくなり、ローンが払えなくなった</b>住み慣れた家を手放す決心がつかず、滞納が続いていた方。引っ越さずに済む方法があると知って、相談を決めました。</li></ul><p class="n">公式サイトに載っている利用者の声を要約（2026年12月28日確認）</p></div><a class="btn" href="https://re-try.org/lp1/" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_retry">任意売却について無料で相談する</a></div></section>
+<section><div class="w"><img src="/assets/soco/h_new.png" alt="" width="409" height="300" class="pic" loading="lazy"><h2>同じ家に住み続けたいなら、つなぎ家</h2><p>売ったあとも、引っ越さずに今の家で暮らせます。最短5日で現金を受け取れるので、支払いが迫っている人にも間に合います。</p><p>相続の登記や借金の整理も、提携の司法書士や弁護士にまとめて相談できます。オンラインで、離れて暮らす家族と一緒に説明を聞くこともできます。</p><dl><div><dt>相談料</dt><dd>無料</dd></div><div><dt>現金化</dt><dd>最短5日</dd></div><div><dt>知られずに</dt><dd>売却の情報は公開されない</dd></div></dl><a class="btn o" href="https://tunagi-ya.jp/" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_tsunagiya">つなぎ家に無料で相談する</a></div></section>
+<section class="pale"><div class="w"><h2>1都3県で、先に審査だけ受けたいなら</h2><p class="role">総合マネージメントサービス（東京・日本橋）</p><p>東京、神奈川、千葉、埼玉の物件が対象です。査定も相談も無料で、成約するまでお金はかかりません。自宅兼事務所や店舗でも相談できます。</p><a class="btn o" href="https://www.ams-tokyo.co.jp/afset/afleaseback.php" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_ams">リースバックの無料審査を申し込む</a></div></section>
+<section><div class="w"><img src="/assets/soco/h_memo.png" alt="" width="152" height="202" class="pic p" loading="lazy"><h2>電話の前に、この4つだけメモする</h2><ol class="ask"><li>ローンの残りはいくら？<small>返済予定表か、銀行のアプリで見られます</small></li><li>毎月の返済額と、遅れている月数は？</li><li>家の住所、広さ、築年数は？</li><li>住み続けたい？ 手放してもいい？</li></ol><p style="margin:0">4つ目が決まっていると、話がいちばん早く進みます。</p></div></section>
+<section class="pale"><div class="w"><h2>相談する前に、気になること</h2><details><summary>滞納していなくても相談できますか？</summary><p>できます。滞納する前のほうが、使える方法も多く、売る時期も自分で決められます。</p></details><details><summary>家族や近所に知られませんか？</summary><p>ふつうの売却と同じように進むので、事情を周りに話す必要はありません。連絡の時間や手段も、最初に希望を伝えられます。</p></details><details><summary>リースバックの売値は、相場と同じですか？</summary><p>ふつうに売るより低めになり、毎月の家賃もかかります。引っ越し費用や学区が変わらないことも含めて、数字を並べて比べてみてください。</p></details><details><summary>任意売却とリースバックは、一緒に使えますか？</summary><p>使えることがあります。両方を扱う窓口に、「住み続けたい」と最初に伝えてください。</p></details></div></section>
+<section class="end"><div class="w"><h2>一人で計算しているより、10分話したほうが早いです</h2><p>今の残高と、毎月いくらなら払えるか。それだけ伝えれば、使える方法を教えてもらえます。</p><a class="btn" href="https://re-try.org/lp1/" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_retry">返済の悩みを無料で相談する</a><a class="btn o" href="https://tunagi-ya.jp/" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_tsunagiya">今の家に住み続ける方法を聞く</a></div></section>
+<section id="about"><div class="w"><h2>書いている人</h2><p>いえうりノート編集部。都内に住む会社員です。ハウスメーカーで新居を建てながら、いまの家を仲介会社と一緒に売っています。売る側として調べたこと、やってみて分かったことを書いています。</p><p class="n">お問い合わせは、Instagram <a href="https://www.instagram.com/fudou_ieuritai/" target="_blank" rel="noopener">@fudou_ieuritai</a> のDMまで。</p>
+<h3>広告について</h3><p class="n">このサイトは広告（PR）を含み、掲載サービスへの申し込みで運営者が報酬を受け取る場合があります。載せる順番と内容は、運営者が決めています。</p><h3>プライバシーについて</h3><p class="n" style="margin:0">アクセス解析のためにCookieを使う場合があります。個人を特定する情報は含みません。お問い合わせでいただいた情報は、返信のためだけに使います。</p></div></section></main>
+<footer><div class="w"><nav><a href="/">家を売る流れ</a><a href="/mansion/">マンションの査定</a><a href="/hoken/">家を買ったあとの保険</a><a href="/iezukuri/">家づくりの順番</a></nav><div class="n"><p>掲載情報は2026年10〜12月時点の公開情報と各社の公式サイトによります。イラスト：ソコスト</p><p>いえうりノート</p></div></div></footer>
+<div class="st" id="st"><a class="" href="https://re-try.org/lp1/" target="_blank" rel="nofollow sponsored noopener" data-cta="loan_retry">返済の悩みを無料で相談する</a></div><script>(function(){var s=document.getElementById('st'),f=document.querySelector('.fv'),e=document.querySelector('.end');function u(){s.classList.toggle('on',f.getBoundingClientRect().bottom<0&&e.getBoundingClientRect().top>innerHeight)}addEventListener('scroll',u,{passive:true});u()})();</script></body></html>
