@@ -1,0 +1,94 @@
+{
+ "base": "https://fudosan.mikeikendojo.com",
+ "home": "/",
+ "home_page": "index.html",
+ "name": "いえうりノート",
+ "tag": "建てながら売る会社員の記録",
+ "sep": "｜",
+ "lang": "ja",
+ "dir": "articles",
+ "src": "articles",
+ "css": [
+  "/assets/kit.css",
+  "/assets/media.css"
+ ],
+ "head": "<script src=\"/en/tracking.js\" defer></script>",
+ "about": "家の売却、相続した空き家、住み替えの税金と段取りをまとめる日本語のメディア。",
+ "list_title": "家を売る前の読みもの",
+ "list_desc": "相続した空き家、税金の特例、査定と住み替え。売る前に知っておくと損をしにくい記事の一覧です。",
+ "list_lead": "売る時期と順番で、手元に残る額は変わります。いまの家の事情に近い記事から読んでください。",
+ "cats": [
+  {
+   "id": "akiya",
+   "nav": "相続・空き家",
+   "title": "相続した家・空き家",
+   "lead": "実家をどうするか。期限のある特例から先に見ます。"
+  },
+  {
+   "id": "tax",
+   "nav": "税金",
+   "title": "売ったときの税金",
+   "lead": "控除、取得費、確定申告。手取りに響く順にまとめます。"
+  },
+  {
+   "id": "satei",
+   "nav": "査定と売り方",
+   "title": "査定と売り方",
+   "lead": "仲介、買取、査定額の読み方を比べます。"
+  },
+  {
+   "id": "move",
+   "nav": "住み替え",
+   "title": "住み替え・ローン",
+   "lead": "売るのと買うの、どちらを先にするか。"
+  }
+ ],
+ "offers": {
+  "rakuuru": {
+   "url": "https://raku-uru.org/",
+   "attr": "target=\"_blank\" rel=\"noopener\""
+  },
+  "wakegai": {
+   "url": "https://wakegai.jp/",
+   "attr": "target=\"_blank\" rel=\"noopener\""
+  }
+ },
+ "footer_nav": [
+  [
+   "/",
+   "家の売り方"
+  ],
+  [
+   "/mansion/",
+   "マンションの査定"
+  ],
+  [
+   "/loan/",
+   "ローンが苦しいとき"
+  ],
+  [
+   "/articles/",
+   "記事一覧"
+  ]
+ ],
+ "writer": "いえうりノート編集部。お問い合わせは、Instagram <a href=\"https://www.instagram.com/fudou_ieuritai/\" target=\"_blank\" rel=\"noopener\">@fudou_ieuritai</a> のDMまで。",
+ "ad_note": "このサイトは広告を含み、申し込みに応じて報酬を受け取る場合があります。料金や条件は変わるので、申し込む前に公式サイトで確かめてください。税金の記事は一般的な説明です。申告の前に、税務署か税理士に確かめてください。",
+ "credit": "イラスト：ソコスト",
+ "ng_words": [
+  "近年注目",
+  "お悩みではありませんか",
+  "圧倒的",
+  "課題解決",
+  "このように",
+  "することが可能です",
+  "必ず当たる",
+  "絶対に当たる"
+ ],
+ "pages": [
+  "/",
+  "/mansion/",
+  "/loan/",
+  "/hoken/",
+  "/iezukuri/"
+ ]
+}

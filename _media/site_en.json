@@ -1,0 +1,82 @@
+{
+ "base": "https://fudosan.mikeikendojo.com",
+ "home": "/en/",
+ "home_page": "en/index.html",
+ "name": "Tokyo Landing Notes",
+ "tag": "written in Tokyo",
+ "sep": " | ",
+ "lang": "en",
+ "dir": "en/guides",
+ "src": "articles_en",
+ "css": [
+  "https://fonts.googleapis.com/css2?family=Overpass:wght@400;800;900&display=swap",
+  "/en/kit.css",
+  "/assets/media.css"
+ ],
+ "head": "<script src=\"/en/tracking.js\" defer></script>",
+ "about": "Short English guides to arriving in Tokyo, registering an address and renting a furnished room without a personal guarantor.",
+ "list_title": "Guides to settling in Tokyo",
+ "list_desc": "Plain-English guides to renting in Tokyo, move-in costs, address registration and the first weeks in Japan.",
+ "list_lead": "Rules, costs and the order to do things in, with the official page linked each time.",
+ "cats": [
+  {
+   "id": "rules",
+   "nav": "Rules",
+   "title": "Rules and paperwork",
+   "lead": "What the ward office and the landlord will ask you for."
+  },
+  {
+   "id": "cost",
+   "nav": "Costs",
+   "title": "What it costs",
+   "lead": "Rent, fees and the first month, in yen and dollars."
+  },
+  {
+   "id": "area",
+   "nav": "Areas",
+   "title": "Where to live",
+   "lead": "Wards and stations compared by rent and commute."
+  },
+  {
+   "id": "case",
+   "nav": "Your situation",
+   "title": "By situation",
+   "lead": "Working holiday, students, company transfers and short stays."
+  }
+ ],
+ "offers": {
+  "xross": {
+   "ad": true,
+   "url": "https://px.a8.net/svt/ejp?a8mat=4BIZXI+893HTE+4EZ2+C164Z",
+   "attr": "target=\"_blank\" rel=\"nofollow sponsored noopener\"",
+   "pixel": "<img class=\"px\" src=\"https://www15.a8.net/0.gif?a8mat=4BIZXI+893HTE+4EZ2+C164Z\" width=\"1\" height=\"1\" alt=\"\">"
+  }
+ },
+ "footer_nav": [
+  [
+   "/en/",
+   "Home"
+  ],
+  [
+   "/en/furnished-tokyo/",
+   "Furnished rooms"
+  ],
+  [
+   "/en/late-arrival-tokyo/",
+   "Landing late"
+  ],
+  [
+   "/en/guides/",
+   "All guides"
+  ]
+ ],
+ "writer": "Tokyo Landing Notes is run by an office worker in Tokyo. Contact: Instagram <a href=\"https://www.instagram.com/fudou_ieuritai/\">@fudou_ieuritai</a>.",
+ "ad_note": "Some companies here pay us a commission. It does not change the price you pay. Rules change, so check the official page before you act.",
+ "credit": "We use Google Analytics, Google Ads and Microsoft Clarity to see how the page is used.",
+ "pages": [
+  "/en/",
+  "/en/furnished-tokyo/",
+  "/en/late-arrival-tokyo/",
+  "/en/japanese-skincare/"
+ ]
+}

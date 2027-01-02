@@ -1,0 +1,111 @@
+{
+ "published": "2027-01-02",
+ "updated": "2027-01-02",
+ "cat": "rules",
+ "offer": "xross",
+ "short": "The 14-day address rule",
+ "sub": "What to ask a landlord before you pay, so the ward office visit goes smoothly",
+ "title": "Japan’s 14-day address rule: what to ask before you rent",
+ "h1": "Japan gives you 14 days to register your address. Check this before you rent",
+ "desc": "If you stay in Japan for more than three months, you register your address within 14 days of moving in. What to bring, who is exempt, and what to ask a landlord before you pay.",
+ "lead": "You land, you find a room, and a clock starts. Not every room in Tokyo lets you put it on your residence card, and that is hard to fix after you have paid. Ask one question first.",
+ "img": [
+  "/en/img/neighborhood.webp",
+  1080,
+  720
+ ],
+ "answer": "Register at the ward office within 14 days of moving in. Before you pay for a room, get a written yes to “Can I register this address?”",
+ "facts": [
+  [
+   "Who",
+   "Anyone staying more than 3 months<small>Temporary visitors are exempt</small>"
+  ],
+  [
+   "Deadline",
+   "14 days after you settle at the address"
+  ],
+  [
+   "Where",
+   "The city or ward office for that address"
+  ],
+  [
+   "Bring",
+   "Residence card<small>Or your passport, if the card will be mailed to you</small>"
+  ],
+  [
+   "Cost",
+   "Free"
+  ]
+ ],
+ "faq": [
+  [
+   "Does the clock start when I land?",
+   "It starts when you settle at an address, not at the airport. Immigration can also cancel a residence status if no address has been reported within 90 days of landing, unless there is a good reason. So a long hotel stay is not a way around it."
+  ],
+  [
+   "I am on a working holiday visa. Does this apply to me?",
+   "Yes, if you were given more than three months. You will have a residence card, and the address goes on the back of it."
+  ],
+  [
+   "What if I move to another room later?",
+   "Moving to a different city or ward means two visits: a move-out notice at the old office, then a move-in notice at the new one within 14 days. Inside the same ward, one visit to report the new address is enough."
+  ],
+  [
+   "My family is coming too. What do we need?",
+   "Bring everyone’s cards or passports. If the head of the household is also a foreign resident, you need papers that prove the relationship, such as a marriage or birth certificate, with a Japanese translation."
+  ]
+ ],
+ "related": [
+  [
+   "/en/furnished-tokyo/",
+   "Furnished rooms in Tokyo",
+   "Rent, fees and day-one cost, ward by ward"
+  ],
+  [
+   "/en/late-arrival-tokyo/",
+   "Landing in Tokyo late",
+   "The ride and the data plan to book first"
+  ]
+ ],
+ "sources": [
+  [
+   "Ministry of Internal Affairs and Communications: Move in / Move out",
+   "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/zairyu/english/move-in_move-out.html"
+  ],
+  [
+   "Immigration Services Agency: guidebook for foreign residents, chapter 1",
+   "https://www.moj.go.jp/isa/content/001453431.pdf"
+  ],
+  [
+   "Immigration Services Agency: revocation of status and the 90-day rule",
+   "https://www.moj.go.jp/isa/content/920000172.pdf"
+  ],
+  [
+   "XROSS HOUSE FAQ no. 47: moving your residence record (Japanese)",
+   "https://x-house.co.jp/faq/contract/47/"
+  ],
+  [
+   "XROSS HOUSE: residence card guide",
+   "https://x-house.co.jp/en/column/usefulinfo/xross-2326/"
+  ]
+ ],
+ "cta": "Ask XROSS HOUSE about a room",
+ "cta_small": "Furnished, from one month. Tap the globe icon for English",
+ "end_h2": "Send one question tonight",
+ "end_p": "Pick the room you like most and ask whether you can register the address there. Keep the reply. The rest can wait until you land."
+}
+<!--body-->
+<section><div class="w"><h2>Which kind of room can you register?</h2><table class="c3"><thead><tr><th>Where you stay</th><th>Registration</th><th>What to do</th></tr></thead><tbody>
+<tr><th>Hotel or hostel</th><td>Don’t count on it</td><td>Use it for the first nights only</td></tr>
+<tr><th>Short-stay or monthly apartment</th><td><strong>Depends on the operator</strong></td><td>Get the answer in writing before you pay</td></tr>
+<tr><th>Share house</th><td><strong>Depends on the operator</strong></td><td>Ask, and ask whose name is on the mailbox</td></tr>
+<tr class="me"><th>Furnished apartment with a lease</th><td><strong>Usually yes</strong></td><td>Confirm, then keep the lease with you</td></tr>
+<tr><th>Friend’s place</th><td>Needs your friend’s agreement</td><td>Check that their lease allows a second person</td></tr></tbody></table>
+<p class="n">Our summary of common practice, not a legal list. The ward office and your landlord have the final word.</p>
+<p style="margin:0">XROSS HOUSE says in its FAQ that <b class="mk">residents can move their residence record to the property</b>. For any other company, look for the same line or ask for it by email.</p></div></section>
+<section class="pale"><div class="w"><h2>The order that saves you a second trip</h2><ol class="ask"><li>Before you fly: ask about registration<small>Copy the message further down this page</small></li><li>At the airport: get your residence card<small>Seven airports hand it over on arrival: Narita, Haneda, Kansai, Chubu, New Chitose, Hiroshima and Fukuoka. Elsewhere your passport is stamped and the card is mailed after you register</small></li><li>Move in, and note the exact address<small>Building name and room number included, written in Japanese</small></li><li>Within 14 days: go to the ward office<small>They print the address on the back of your card</small></li><li>Then do the bank and the phone<small>Most will want to see the address on the card, so this step comes last</small></li></ol></div></section>
+<section><div class="w"><h2>What to put in your bag</h2><ul class="cond"><li><b>Residence card, or passport</b>Passport only if your card is coming by mail.</li><li><b>Your address in Japanese</b>A screenshot of the lease works well.</li><li><b>Cards and passports for family</b>Plus translated proof of the relationship.</li></ul>
+<p>The form asks for your old address too. If you are coming from abroad, the country is usually what they want there.</p><p style="margin:0">March and April are busy, when people move for school and work. If you can choose, go on a weekday morning.</p></div></section>
+<section class="pale"><div class="w"><h2>Copy this message to the landlord</h2><div class="memo"><p>Hello. I plan to move in on [date] and stay for [number] months. My visa type is [visa]. Can I register this address at the ward office and have it on my residence card? Is there anything I need from you for that? Please reply in writing. Thank you.</p></div>
+<p><b>Good answer:</b> “Yes, you can register here.”</p><p style="margin:0"><b>Keep looking if you hear:</b> “Please use a friend’s address” or “You don’t need to register.” If you are staying more than three months, you do.</p></div></section>
+<section id="offer"><div class="w"><h2>Is XROSS HOUSE right for you?</h2><dl><div><dt>Registration</dt><dd>Allowed, according to its FAQ</dd></div><div><dt>Shortest stay</dt><dd>1 month</dd></div><div><dt>Move-in fee</dt><dd>¥50,000 (about $310) for a furnished apartment<small>Plus the guarantee company’s fee. Ask for your figure</small></dd></div><div><dt>Good fit</dt><dd>Staying a few months or longer with no one in Japan to co-sign</dd></div><div><dt>Not a fit</dt><dd>A trip of a few weeks, or anyone who needs a large room</dd></div></dl><p class="n" style="margin:0">$1 = ¥162. XROSS HOUSE pays us a commission when a reader moves in.</p></div></section>
